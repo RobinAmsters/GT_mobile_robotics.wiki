@@ -18,4 +18,8 @@ Initialize a ROS master and the neccesary tutlebot nodes:
 `roslaunch turtlebot3_bringup turtlebot3_robot.launch`
 
 # Teleoperation 
-Uncer construction
+You can test your connection by running the teleoperation example. On either the remote PC or on the raspberry pi run the following command:
+
+`roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
+
+This will allow you to control the Turlebot with your keyboard.
