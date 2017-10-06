@@ -1,0 +1,1 @@
+No frequently asked questions are available yet. If you encounter a problem, you can [submit an issue](https://github.com/RobinAmsters/GT_mobile_robotics/issues).
