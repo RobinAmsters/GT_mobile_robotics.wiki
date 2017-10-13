@@ -4,7 +4,7 @@
 The robots that are used at group T are Turtlebots. We use the third iteration of this platform, more specifically the burger model. It is comprised of a few main components:
 - **laser scanner** : on the very top of the Turlebot, you will find a 360° LIDAR sensor. 
 
-![ ](http://turtlebot3.robotis.com/en/latest/_images/turtlebot3_burger_components.png  "Turtlebot 3 burger")
+![ ](images/TB3_burger.png "Turtlebot 3 burger")
 
 The full documentation can be found on the [official wiki](http://turtlebot3.robotis.com/en/latest/).
 
@@ -15,7 +15,8 @@ The turlebot is the flagship robot of the [robotic operating system](http://www.
 
 ## Dowloading the files
 You can download all the files in this repository as a .zip file. This will download the wiki as well, which might be usefull as you will not be able to access the internet while you are connected to the Turtlebot. The documentation is written as markdown files, which you can view offline with a markdown viewer such as [markdownpad](http://markdownpad.com/) (for windows) or [remarkable](https://remarkableapp.github.io/)  (for linux). 
-![](https://imgur.com/ecsiIa7.jpg)
+
+![](images/download_files.jpg)
 
 ## Installing the software
 The required software depends on the subject you are taking:
