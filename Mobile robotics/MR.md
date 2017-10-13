@@ -8,6 +8,6 @@
 
 ## Links to the excercise sessions
 
- - [Session 1](Session_1.md)
- - [Session 2](Session_2.md)
- - [Session 3](Session_3.md)
+ - [Session 1](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Session_1)
+ - [Session 2](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Session_2)
+ - [Session 3](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Session_3)
