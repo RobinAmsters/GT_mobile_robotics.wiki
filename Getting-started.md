@@ -12,6 +12,11 @@ The full documentation can be found on the [official wiki](http://turtlebot3.rob
 The turlebot is the flagship robot of the [robotic operating system](http://www.ros.org/).  ROS is an open-source, meta-operating system used in robotics research and industry. It combines the efforts of researchers around the world, so that others have to spend less time 'reinventing the wheel'. It provides functionality like hardware abstraction, localization, navigation, visualization and much more in a communication infrastructure that is easy to scale. ROS is truly a godsend for research and teaching. Prior to it's introduction, researchers and teachers had to first select hardware, build a robot, write drivers for the sensors and motors before they could even begin to think about higher level applications such as navigation. An enormous amount of time was spent solving the same problems. Today, one can simply buy one of the many [ROS-enabled robots](http://robots.ros.org/) and get started right away! ROS is often used in robotics research, but also has a branch that is focussed on [industrial robots](http://rosindustrial.org/) industrial robots. In these courses you will therefore learn skills that can help you in your future robotics career.
 
 # Getting started
+
+## Dowloading the files
+You can download all the files in this repository as a .zip file. This will download the wiki as well, which might be usefull as you will not be able to access the internet while you are connected to the Turtlebot. The documentation is written as markdown files, which you can view offline with a markdown viewer such as [markdownpad](http://markdownpad.com/) (for windows) or [remarkable](https://remarkableapp.github.io/)  (for linux).
+![](https://imgur.com/ecsiIa7.jpg)
+
 Flip the switch at the back of the Turtlebot to turn it on. 
 
 ## Establishing connection
