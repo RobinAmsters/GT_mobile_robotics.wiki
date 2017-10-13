@@ -1,3 +1,5 @@
 [Home](https://github.com/RobinAmsters/GT_mobile_robotics/wiki)
-* [Getting started](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Getting-started)
-* [FAQ](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/FAQ)
+[Getting started](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Getting-started)
+[Mobile robotics](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/MR)
+[Embedded control systems](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/ECS)
+[FAQ](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/FAQ)
