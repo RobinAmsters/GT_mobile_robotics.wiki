@@ -1,3 +1,4 @@
+**Under construction**
 # Exercise session 1 - Introduction and Dead Reckoning
 This exercise session is comprised of two parts. The goal of the first part is to familiarize you with the hardware and software that we will be using for the exercise sessions. 
 
