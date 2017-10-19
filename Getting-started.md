@@ -3,11 +3,13 @@
 
 ## Turtlebot 3
 The robots that are used at group T are Turtlebots. We use the third iteration of this platform, more specifically the burger model. It is comprised of a few main components:
-- **laser scanner** : on the very top of the Turlebot, you will find a 360° LIDAR sensor. 
 
-![ ](images/TB3_burger.png "Turtlebot 3 burger")
+- **LIDAR** : on the very top of the Turlebot, you will find a 360° laser scanner. This sensor transmits a rotating laser. This laser reflects of nearby obstacles. By using the reflection time, distance to the obstacles can be obtained. These can be used to build a map of the environment.
+- **Raspberry Pi**: underneath the LIDAR you will find a Raspberry Pi 3. This credit card-sized computer runs a special version of ubuntu linux. Since its introduction a few years ago, the Raspberry Pi has gained incredible popularity among hobbyists and researchers due to its small size, low cost and power use. Its most usefull in applications that need a computer, but not a huge amount of processing power. On the Turtlebot, its job is to read out the data from the and communicate this with a 'master' pc, which does the actual computations.
+- **OpenCR**: just above the battery and the motors, you will find the hardware control board. It contains an onboard IMU with a three axis accelerometer, gyroscope and magnetometer. Its main function is to connect the raspberry pi, the motor and the sensors.
+<img src="images/TB3_burger.png" width="750" />
 
-The full documentation can be found on the [official wiki](http://turtlebot3.robotis.com/en/latest/).
+The Turtlebot 3 is a very new platform. Pre orders started shipping in june of 2017. As such there might be a few bugs that have to be worked out. If you have any problems, take a look at the [frequently asked questions](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/FAQ). This documentation is kept brief, but you can find much more information on the [official wiki](http://turtlebot3.robotis.com/en/latest/). If none of your questions were answered, you can always ask the lab responsible or you can [submit an issue](https://github.com/RobinAmsters/GT_mobile_robotics/issues).
 
 ## ROS
 The turlebot is the flagship robot of the [robotic operating system](http://www.ros.org/).  ROS is an open-source, meta-operating system used in robotics research and industry. It combines the efforts of researchers around the world, so that others have to spend less time 'reinventing the wheel'. It provides functionality like hardware abstraction, localization, navigation, visualization and much more in a communication infrastructure that is easy to scale. ROS is truly a godsend for research and teaching. Prior to it's introduction, researchers and teachers had to first select hardware, build a robot, write drivers for the sensors and motors before they could even begin to think about higher level applications such as navigation. An enormous amount of time was spent solving the same problems. Today, one can simply buy one of the many [ROS-enabled robots](http://robots.ros.org/) and get started right away! ROS is often used in robotics research, but also has a branch that is focussed on [industrial robots](http://rosindustrial.org/) industrial robots. In these courses you will therefore learn skills that can help you in your future robotics career.
