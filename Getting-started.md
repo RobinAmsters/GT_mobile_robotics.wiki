@@ -14,6 +14,10 @@ The Turtlebot 3 is a very new platform. Pre orders started shipping in june of 2
 ## ROS
 The turlebot is the flagship robot of the [robotic operating system](http://www.ros.org/).  ROS is an open-source, meta-operating system used in robotics research and industry. It combines the efforts of researchers around the world, so that others have to spend less time 'reinventing the wheel'. It provides functionality like hardware abstraction, localization, navigation, visualization and much more in a communication infrastructure that is easy to scale. ROS is truly a godsend for research and teaching. Prior to it's introduction, researchers and teachers had to first select hardware, build a robot, write drivers for the sensors and motors before they could even begin to think about higher level applications such as navigation. An enormous amount of time was spent solving the same problems. Today, one can simply buy one of the many [ROS-enabled robots](http://robots.ros.org/) and get started right away! ROS is often used in robotics research, but also has a branch that is focussed on [industrial robots](http://rosindustrial.org/) industrial robots. In these courses you will therefore learn skills that can help you in your future robotics career.
 
+ROS works via a publisher-subscriber interface. Programs are broken up into smaller units called 'nodes'. Example functionalities of a node are: reading data from a sensor, computing a trajectory or estimating a location. Nodes communicate with each other trough 'topics'. A node can make information available by 'publishing' it on a topic. This information is made available in the form of a 'message' (which is wat the data formats in ROS are called). Another node can then 'subscribe'. Publishing nodes don't care if anyone subscribes to the topic, they just make the information available. Likewhise a subscribing node doesn't necessarily know if anything has been published. This approach allows you to modularly build your program and abstract a number of layers.
+
+![](images/publish_subscribe_concept.png) 
+
 # Getting started
 
 ## Dowloading the files
