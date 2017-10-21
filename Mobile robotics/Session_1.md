@@ -36,7 +36,7 @@ stopRobot(); 		% find the function to make the robot stop
 ## Exercise 2
 Your next assignment is to write a control program for the robot to follow the pattern shown in figure below. You will certainly have to use the structure of the code you have developed in Exercise 1. Try to break down this pattern in different parts that are executed in order.
 
-![](../images/session_1_ellipse.png)
+![](https://imgur.com/WizI4x9.png)
 
 ## Exercise 3
 In the first two exercises you made your robot follow a certain trajectory. Now we will take a look at how position estimates can evolve when using dead reckoning. Simulate different robot configurations with the file *startup_config.m*. This can be done by changing the variable *config_ID* (a number from 1 to 3). What kind of errors do you see ? What is the difference between the different configurations ? Be sure to run the same configuration a few times (can be done by changing *n_loops*).
@@ -46,7 +46,7 @@ You now have a better idea of how dead reckoning introduces localization errors.
 
 By executing *startup_DeadReckoning* at the same level then the toolbox folders, you will have a first impression of the error ellipses. By changing  the process noise matrix **V**, the shape of the current error ellipses will change.
 
-![](../images/process_covariance.jpg)
+![](https://imgur.com/ITIazSS.png) 
 
 1. Why is the ellipse shifting in orientation with the default values?
 2. Now take a really small variance on the angle, and change nothing to variance on the distance. Initially, the ellipse is nearly just an interval (no width, only heigth, like your preparation in 1D). Why is this not the case after the first turn?
