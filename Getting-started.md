@@ -44,10 +44,10 @@ The required software depends on the subject you are taking:
 
 If you are not using linux as your operating system, you will also need the program [putty](http://www.putty.org/) to establish an SSH connection.
 
-# Establishing connection
+## Establishing connection
 Before you can make your robot do anything, you must first establish a connection between your computer and the raspberry pi of the Turtlebot.  In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'.  Flip the switch at the back of the Turtlebot to turn it on. Then, on the remote PC (master) connect to the Turtlebot 3 wifi.
 
-## Teleoperation 
+### Teleoperation 
 You can test your connection by running the teleoperation example. Make an SSH connection (open a putty window and connect to IP address 192.168.42.1 ) and run the following command:
 
 `roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
