@@ -26,7 +26,7 @@ The first exercise is to make your Turlebot drive for 2 meters in a straigth lin
 ```matlab
 s = 0;			% start distance is 0m
 ???				% find the function to make the robot start driving
-while s <= 2		
+while s <= 2
 	ds = 		% check the distance the robot has driven
 	s = s+ds; 	% add displacement to the total distance
 end
@@ -46,6 +46,7 @@ You now have a better idea of how dead reckoning introduces localization errors.
 
 By executing *startup_DeadReckoning* at the same level then the toolbox folders, you will have a first impression of the error ellipses. By changing  the process noise matrix **V**, the shape of the current error ellipses will change.
 
-$$\boldsymbol{V} = \left[ \matrix{\sigma^2_{distance} & 0 \\ 0 & \sigma² _{angle}} \right] $$
+![](../images/process_covariance.jpg)
+
 1. Why is the ellipse shifting in orientation with the default values?
 2. Now take a really small variance on the angle, and change nothing to variance on the distance. Initially, the ellipse is nearly just an interval (no width, only heigth, like your preparation in 1D). Why is this not the case after the first turn?
