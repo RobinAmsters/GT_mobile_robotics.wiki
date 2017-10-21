@@ -1,4 +1,11 @@
 **Under construction**
+## Contents
+1. <a href="#introduction">Introduction</a>
+1. <a href="#start">Getting started</a>
+1. <a href="#charging">Charging the battery</a>
+1. <a href="#shutdown">Shutdown</a>
+
+<a name="introduction" />
 # Introduction
 
 ## Turtlebot 3
@@ -14,10 +21,11 @@ The Turtlebot 3 is a very new platform. Pre orders started shipping in june of 2
 ## ROS
 The turlebot is the flagship robot of the [robotic operating system](http://www.ros.org/).  ROS is an open-source, meta-operating system used in robotics research and industry. It combines the efforts of researchers around the world, so that others have to spend less time 'reinventing the wheel'. It provides functionality like hardware abstraction, localization, navigation, visualization and much more in a communication infrastructure that is easy to scale. ROS is truly a godsend for research and teaching. Prior to it's introduction, researchers and teachers had to first select hardware, build a robot, write drivers for the sensors and motors before they could even begin to think about higher level applications such as navigation. An enormous amount of time was spent solving the same problems. Today, one can simply buy one of the many [ROS-enabled robots](http://robots.ros.org/) and get started right away! ROS is often used in robotics research, but also has a branch that is focussed on [industrial robots](http://rosindustrial.org/) industrial robots. In these courses you will therefore learn skills that can help you in your future robotics career.
 
-ROS works via a publisher-subscriber interface. Programs are broken up into smaller units called 'nodes'. Example functionalities of a node are: reading data from a sensor, computing a trajectory or estimating a location. Nodes communicate with each other trough 'topics'. A node can make information available by 'publishing' it on a topic. This information is made available in the form of a 'message' (which is wat the data formats in ROS are called). Another node can then 'subscribe'. Publishing nodes don't care if anyone subscribes to the topic, they just make the information available. Likewhise a subscribing node doesn't necessarily know if anything has been published. This approach allows you to modularly build your program and abstract a number of layers.
+ROS works via a publisher-subscriber interface. Programs are broken up into smaller units called 'nodes'. Example functionalities of a node are: reading data from a sensor, computing a trajectory or estimating a location. Nodes communicate with each other trough 'topics'. A node can make information available by 'publishing' it on a topic. This information is made available in the form of a 'message' (which is wat the data formats in ROS are called). Another node can then 'subscribe'. Publishing nodes don't care if anyone subscribes to the topic, they just make the information available. Likewhise a subscribing node doesn't necessarily know if anything has been published. This approach allows you to modularly build your program and abstract a number of layers. The connections of different nodes can be visualized in a graph. Nodes are drawn as ellipses, and topics are drawn as rectangles.
 
 ![](images/publish_subscribe_concept.png) 
 
+<a name="start" />
 # Getting started
 
 ## Dowloading the files
@@ -32,28 +40,41 @@ The required software depends on the subject you are taking:
 
 - **Embedded control systems**: This course requires a full installation of ROS. First you will have to install [ubuntu](https://help.ubuntu.com/community/Installation/FromUSBStickQuick). We will use the 'kinetic' distribution of ROS, installation instructions can be found [here](http://wiki.ros.org/kinetic/Installation/Ubuntu). 
 
+If you are not using linux as your operating system, you will also need the program [putty](http://www.putty.org/) to establish an SSH connection.
+
 # Establishing connection
-Before you can make your robot do anything, you must first establish a connection between your computer and the onboard computer of the Turtlebot (which is a raspberry pi). In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'. 
-
-### On the Turtlebot (slave)
-Flip the switch at the back of the Turtlebot to turn it on. Execute the commands below in order while the robot is connected to a screen. If you are asked for a password, enter 'groupRBP'. While you are entering the password you will not see your cursor move, you will also see no stars or dots appear to indicate the number of letters you have typed. This is normal, just enter the password and press enter.
-
-`sudo ifup wlan0`
-
-`sudo service dnsmasq start`
-
-### On the remote PC (master)
-Connect to the Turtlebot 3 wifi
-Make an SSH connection to the raspberry pi with putty (IP: 192.168.42.1) or with the following terminal command:
-`ssh rosberrypi@192.168.42.1`
-
-Initialize a ROS master and the neccesary tutlebot nodes:
-
-`roslaunch turtlebot3_bringup turtlebot3_robot.launch`
+Before you can make your robot do anything, you must first establish a connection between your computer and the raspberry pi of the Turtlebot.  In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'.  Flip the switch at the back of the Turtlebot to turn it on. Then, on the remote PC (master) connect to the Turtlebot 3 wifi.
 
 ## Teleoperation 
-You can test your connection by running the teleoperation example. On either the remote PC or on the raspberry pi run the following command:
+You can test your connection by running the teleoperation example. Make an SSH connection (open a putty window and connect to IP address 192.168.42.1 ) and run the following command:
 
 `roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
 
 This will allow you to control the Turlebot with your keyboard.
+
+<a name="charging" />
+# Charging
+## How to charge the battery
+The robot will make a warning sound when the battery is low. Use the included charger mounted on the side of the turtlebot to charge the battery.
+
+Alternatively, you can keep using the Turtlebot by connecting the power supply directly to the robot. If you'll be using the robot mostly stationary for a while, its advised to use this method, as the batteries don't last very long.
+<img src="images/direct_power.jpg" width="350" />
+
+## How to remove the battery
+Should you need to remove the battery, disconnect it form the robot first. Then, pull out the bracket and take the battery out.
+![](images/battery_removal.jpg)
+
+The battery has two connectors. One for the robot, and one for the charger.
+![](images/battery_connectors.jpg)
+
+<a name="shutdown" />
+# Shutdown
+It is very important that you shutdown the Turtlebots correctly!  Failing to do so might cause the SD card to become corrupted. Which means you can't use the robot for an hour or more (and will greatly annoy your lab responsible). Fortunately, shutting down your robot properly is quite easy:
+
+
+1. Shutdown any processes that might be running in any putty windows. Don't just close the window! You first need to shutdown the process by pressing control+C. When your cursor is blinking, you will know that you have properly stopped the proces. You can then close all windows except one.
+2. In the putty window that is still open, type the command below. If you are asked for a password, type **groupRBP**. Mind the capital letters! You will not see any stars appearing when you start typing like you are used to. Your keys are being registered though, so just type the password and press enter
+
+	`sudo shutdown -h now` 
+
+3. A few seconds after the LIDAR stops spinning, it is safe to turn off the robot with the switch at the back.
