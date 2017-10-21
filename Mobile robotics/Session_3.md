@@ -51,8 +51,8 @@ Now that you have analyzed the individual path planner and understand their basi
 A security firm has hired you as main engineer to develop a new security robot. This robot has to guard a certain perimeter, by following a continuous wall. It has to be capable to find a wall and then just keep following it. Because this robot has to be able to be used at different places, you can’t program a certain path. The only thing you can be sure of is that there are no walls or obstacles inside the perimeter you have to guard. Because this is merely a test phase, this security firm has given you an iRobot Roomba, which the CEO used until now as a vacuum cleaner for his office. 
 A programmer has already written a new set of functions for you, available in MATLAB code 1.  It is your job now to combine these functions, in a state machine (the switch case in MATLAB) and to find the logical relationship between all those function, to achieve this desired wall following behavior. Each functions represents a state in which the robot can enter. All states should be used.
 
-''' matlab
-function finite_state_machine(rpbpt)
+``` matlab
+function finite_state_machine(robot)
 %% Parameters
 currentState='findWall';
 v=$;
@@ -107,4 +107,4 @@ while true
     end
 end
 end
-'''
+```
