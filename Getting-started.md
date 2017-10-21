@@ -1,11 +1,12 @@
 **Under construction**
-## Contents
+# Contents
 1. <a href="#introduction">Introduction</a>
 1. <a href="#start">Getting started</a>
 1. <a href="#charging">Charging the battery</a>
 1. <a href="#shutdown">Shutdown</a>
 
 <a name="introduction" />
+	
 # Introduction
 
 ## Turtlebot 3
@@ -26,6 +27,7 @@ ROS works via a publisher-subscriber interface. Programs are broken up into smal
 ![](images/publish_subscribe_concept.png) 
 
 <a name="start" />
+
 # Getting started
 
 ## Dowloading the files
@@ -53,6 +55,7 @@ You can test your connection by running the teleoperation example. Make an SSH c
 This will allow you to control the Turlebot with your keyboard.
 
 <a name="charging" />
+
 # Charging
 ## How to charge the battery
 The robot will make a warning sound when the battery is low. Use the included charger mounted on the side of the turtlebot to charge the battery.
@@ -68,6 +71,7 @@ The battery has two connectors. One for the robot, and one for the charger.
 ![](images/battery_connectors.jpg)
 
 <a name="shutdown" />
+
 # Shutdown
 It is very important that you shutdown the Turtlebots correctly!  Failing to do so might cause the SD card to become corrupted. Which means you can't use the robot for an hour or more (and will greatly annoy your lab responsible). Fortunately, shutting down your robot properly is quite easy:
 
