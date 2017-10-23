@@ -14,11 +14,11 @@ You can look at the [MATLAB documentation](http://nl.mathworks.com/help/)  for m
 
 ### Questions to hand in at the beginning of the lab
 -  What is the difference between a function and a script (regular MATLAB-file)?
-- Draw the graph for an example ROS program. The goal of this program is to get data from an accelerometer, and record the times at which a collision occurs (i.e. the acceleration exceeds a certain threshold). Use the conventions for drawing a ROS graph.
-- Let’s assume a 1D movement: you are moving at 1m/s and every second, you know that you have an error of +/- 0.1m. 
-	- Draw the error “ellipses” of 3 steps, starting from a certain intial position. 
-	- Are these still error ellipses (Or are they something else) ?  
-	- What can you conclude about your position after those 3 steps? And after 10 steps (no drawing required).
+-  Draw the graph for an example ROS program. The goal of this program is to get data from an accelerometer, and record the times at which a collision occurs (i.e. the acceleration exceeds a certain threshold). Use the conventions for drawing a ROS graph.
+-  Let’s assume a 1D movement: you are moving at 1m/s and every second, you know that you have an error of +/- 0.1m. 
+  - Draw the error “ellipses” of 3 steps (1 second between each step), starting from a certain intial position. 
+  - Are these still error ellipses (Or are they something else) ?  
+  - What can you conclude about your position after those 3 steps? And after 10 steps (no drawing required).
 
 ## Exercise 1
 The first exercise is to make your Turlebot drive for 2 meters in a straigth line, after which it has to stop. The general scheme will be something like this:
