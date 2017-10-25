@@ -1,4 +1,29 @@
-This page contains a bit of extra material. This is mostly meant as a reference for the maintainers of the robots.
+This page contains various bits of extra material. This is mostly meant as a reference for the maintainers of the robots.
+
+# Modifications
+
+A number of modifications have been made to the platform to make it more accessible to students:
+
+1. The raspberry pi functions as an access point. The previous configuration was to have a central access point or to connect the robots to the KU leuven network. Due to slow and unstable connections, students now log onto the robots themselves. The robots show up as a wireless connection (like eduroam or campusroam). When connected to the robot wifi, an SSH connection can be establised on the IP address '192.168.42.1'. 
+2. The acces point services are started on boot. This is done by editing the /etc/rc.local file
+3. The turtlebot3_bringup.launch file is started on boot with the robot_upstart package. Installation is easiest with package manager: `sudo apt-get install ros-kinetic-robot-upstart`
+
+## Aliases 
+
+- eb='gedit ~/.bashrc'
+- nb='sudo nano ~/.bashrc'
+- sb='source ~/.bashrc'
+- gs='git status'
+- gp='git pull'
+- cw='cd ~/catkin_ws'
+- cs='cd ~/catkin_ws/src'
+- cm='cd ~/catkin_ws && catkin_make'
+- teleop='roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch'
+- bringup='roslaunch turtlebot3_bringup turtlebot3_robot.launch'
+
+
+
+# Other
 
 [Complete documentation by the manufacturer](http://turtlebot3.robotis.com/en/latest/)
 
