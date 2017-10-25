@@ -1,12 +1,12 @@
 **Under construction**
 # Contents
 1. <a href="#introduction">Introduction</a>
-1. <a href="#start">Getting started</a>
-1. <a href="#charging">Charging the battery</a>
-1. <a href="#shutdown">Shutdown</a>
+2. <a href="#start">Getting started</a>
+3. <a href="#charging">Charging the battery</a>
+4. <a href="#shutdown">Shutdown</a>
 
 <a name="introduction" />
-	
+​	
 # Introduction
 
 ## Turtlebot 3
@@ -15,7 +15,7 @@ The robots that are used at group T are Turtlebots. We use the third iteration o
 - **LIDAR** : on the very top of the Turlebot, you will find a 360° laser scanner. This sensor transmits a rotating laser. This laser reflects of nearby obstacles. By using the reflection time, distance to the obstacles can be obtained. These can be used to build a map of the environment.
 - **Raspberry Pi**: underneath the LIDAR you will find a Raspberry Pi 3. This credit card-sized computer runs a special version of ubuntu linux. Since its introduction a few years ago, the Raspberry Pi has gained incredible popularity among hobbyists and researchers due to its small size, low cost and power use. Its most usefull in applications that need a computer, but not a huge amount of processing power. On the Turtlebot, its job is to read out the data from the and communicate this with a 'master' pc, which does the actual computations.
 - **OpenCR**: just above the battery and the motors, you will find the hardware control board. It contains an onboard IMU with a three axis accelerometer, gyroscope and magnetometer. Its main function is to connect the raspberry pi, the motor and the sensors.
-<img src="images/TB3_burger.png" width="750" />
+  <img src="images/TB3_burger.png" width="750" />
 
 The Turtlebot 3 is a very new platform. Pre orders started shipping in june of 2017. As such there might be a few bugs that have to be worked out. If you have any problems, take a look at the [frequently asked questions](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/FAQ). This documentation is kept brief, but you can find much more information on the [official wiki](http://turtlebot3.robotis.com/en/latest/). If none of your questions were answered, you can always ask the lab responsible or you can [submit an issue](https://github.com/RobinAmsters/GT_mobile_robotics/issues).
 
@@ -42,23 +42,23 @@ The required software depends on the subject you are taking:
 
 - **Embedded control systems**: This course requires a full installation of ROS. First you will have to install [ubuntu](https://help.ubuntu.com/community/Installation/FromUSBStickQuick). We will use the 'kinetic' distribution of ROS, installation instructions can be found [here](http://wiki.ros.org/kinetic/Installation/Ubuntu). 
 
-If you are not using linux as your operating system, you will also need the program [putty](http://www.putty.org/) to establish an SSH connection.
+If you are not using Linux as your operating system, you will also need the program [putty](http://www.putty.org/) to establish an SSH connection.
 
 ## Establishing connection
 Before you can make your robot do anything, you must first establish a connection between your computer and the raspberry pi of the Turtlebot.  In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'.  Flip the switch at the back of the Turtlebot to turn it on. Then, on the remote PC (master) connect to the Turtlebot 3 wifi.
 
 ### Teleoperation 
-You can test your connection by running the teleoperation example. Make an SSH connection (open a putty window and connect to IP address 192.168.42.1 ) and run the following command:
+You can test your connection by running the teleoperation example. Make an SSH connection (open a putty window and connect to IP address 192.168.42.1 ) and type the following command:
 
-`roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
+`teleop`
 
-This will allow you to control the Turlebot with your keyboard.
+This will allow you to control the Turtlebot with your keyboard.
 
 <a name="charging" />
 
 # Charging
 ## How to charge the battery
-The robot will make a warning sound when the battery is low. Use the included charger mounted on the side of the turtlebot to charge the battery.
+The robot will make a warning sound when the battery is low. Use the included charger mounted on the side of the Turtlebot to charge the battery.
 
 Alternatively, you can keep using the Turtlebot by connecting the power supply directly to the robot. If you'll be using the robot mostly stationary for a while, its advised to use this method, as the batteries don't last very long.
 <img src="images/direct_power.jpg" width="350" />
@@ -79,6 +79,6 @@ It is very important that you shutdown the Turtlebots correctly!  Failing to do 
 1. Shutdown any processes that might be running in any putty windows. Don't just close the window! You first need to shutdown the process by pressing control+C. When your cursor is blinking, you will know that you have properly stopped the proces. You can then close all windows except one.
 2. In the putty window that is still open, type the command below. If you are asked for a password, type **groupRBP**. Mind the capital letters! You will not see any stars appearing when you start typing like you are used to. Your keys are being registered though, so just type the password and press enter
 
-	`sudo shutdown -h now` 
+  `sudo shutdown -h now` 
 
 3. A few seconds after the LIDAR stops spinning, it is safe to turn off the robot with the switch at the back.
