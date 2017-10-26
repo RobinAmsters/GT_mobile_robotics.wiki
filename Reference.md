@@ -9,6 +9,7 @@ A number of modifications have been made to the platform to make it more accessi
    1. The access point services are started on boot
    2. A git pull is initiated for the full repository (in the root directory) and the core turtlebot3_GT (in the catkin workspace) repository
 3. The turtlebot3_GT_bringup.launch file is started on boot with the robot_upstart package. Installation is easiest with package manager: `sudo apt-get install ros-kinetic-robot-upstart`
+4. The raspberrypi boots without graphical interface by default. This can be changes with the raspi-config command. To start the graphical interface, use the command `startx`. 
 
 ## Aliases 
 
