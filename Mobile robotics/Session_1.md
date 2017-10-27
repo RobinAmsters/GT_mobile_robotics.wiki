@@ -21,25 +21,30 @@ You can look at the [MATLAB documentation](http://nl.mathworks.com/help/)  for m
   - What can you conclude about your position after those 3 steps? And after 10 steps (no drawing required).
 
 ## Exercise 1
-The first exercise is to make your Turlebot drive for 2 meters in a straigth line, after which it has to stop. The general scheme will be something like this:
+The first exercise is to make your Turtlebot drive for 2 meters in a straight line, after which it has to stop. You are not allowed to use the function *drive_straight*. You thus need two functions to fulfill this first task: you will need one to control the actuators of the robot (go straight forward or stop) and one to check the distance you have traveled. The general scheme will be something like this:
 
 ```matlab
 s = 0;			% start distance is 0m
-???				% find the function to make the robot start driving
+???				% Find the function to make the robot start driving
 while s <= 2
 	ds = 		% check the distance the robot has driven
 	s = s+ds; 	% add displacement to the total distance
 end
-stopRobot(); 		% find the function to make the robot stop
-
+???	     		% find the function to make the robot stop
 ```
+You can find this skeleton code in the MATLAB file: *Exercise\_1\_1.m*.
+
 ## Exercise 2
+
 Your next assignment is to write a control program for the robot to follow the pattern shown in figure below. You will certainly have to use the structure of the code you have developed in Exercise 1. Try to break down this pattern in different parts that are executed in order.
 
 ![](https://imgur.com/WizI4x9.png)
 
+You can again find some skeleton code in the MATLAB file: *Exercise\_1\_2.m*.
+
 ## Exercise 3
-In the first two exercises you made your robot follow a certain trajectory. Now we will take a look at how position estimates can evolve when using dead reckoning. Simulate different robot configurations with the file *startup_config.m*. This can be done by changing the variable *config_ID* (a number from 1 to 3). What kind of errors do you see ? What is the difference between the different configurations ? Be sure to run the same configuration a few times (can be done by changing *n_loops*).
+
+In the first two exercises you made your robot follow a certain trajectory. Now we will take a look at how position estimates can evolve when using dead reckoning. Simulate different robot configurations with the file *startup_config.m*. This can be done by changing the variable *config\_ID* (a number from 1 to 3). What kind of errors do you see ? What is the difference between the different configurations ? Be sure to run the same configuration a few times (can be done by changing *n_loops*).
 
 ## Exercise 4
 You now have a better idea of how dead reckoning introduces localization errors. The objective is now to make an estimate of the robot’s position, when the “error” (standard deviation) of your sensor is known. This enables you to track how uncertain your position estimate becomes over time. The final exercise is now to see the evolution of error ellipses when dead reckoning.
