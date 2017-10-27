@@ -169,7 +169,9 @@ Set all speeds of the robot to zero
 turtlebot.stop()
 
 **Inputs:**
--None
+
+- None
 
 **Outputs:**
--None
+
+- None
