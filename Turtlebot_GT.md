@@ -1,6 +1,12 @@
 # TB_tools documentation
 
-The MATLAB Robotics System Toolbox already lowers the barrier to entry for robotics programming considerably. It enables communication to ROS-based robots without the need for a full installation of ROS on your computer. This means that you don't need a separate partition, and don't have to learn Linux. However, it still requires knowledge of ROS, which can take a while to master. Seeing there are only three lab sessions in the mobile robotics course, an additional MATLAB toolbox was developed for this course called '*TB_tools*'. This toolbox sits on top of the Robotics System Toolbox, and provides an additional layer of abstraction. With this abstraction comes some restriction, though, as functionality is much more limited. However, it contains everything you need for this course. Below you will find documentation for the files in the toolbox.
+The MATLAB Robotics System Toolbox already lowers the barrier to entry for robotics programming considerably. It enables communication to ROS-based robots without the need for a full installation of ROS on your computer. This means that you don't need a separate partition, and don't have to learn Linux. However, it still requires knowledge of ROS, which can take a while to master. Seeing there are only three lab sessions in the mobile robotics course, an additional MATLAB toolbox was developed for this course called '*TB_tools*'. This toolbox sits on top of the Robotics System Toolbox, and provides an additional layer of abstraction. With this abstraction comes some restriction, though, as functionality is much more limited. However, it contains everything you need for this course. Below you will find documentation for the files in the toolbox. It is good practice to end your program with:
+
+```matlab
+rosshutdown
+```
+
+This will properly shutdown the ROS master on your PC.
 
 ## Launchtest files
 
@@ -30,7 +36,7 @@ Below you will find documentation for the different functions.
 
 <a name="get_odometry" />
 
-### get_odometry
+### <u>get_odometry</u>
 
 Return distance driven and angle turned since the last call to this function.
 
@@ -47,11 +53,11 @@ Return distance driven and angle turned since the last call to this function.
          respectively.
    - dth = Angle turned around the vertical axis since the
          last function call.
-<a name="get_scan" />
+        <a name="get_scan" />
 
-### get_scan
+### <u>get_scan</u>
 
-Get data from laser scanner
+Get data from laser scanner.
 
 **Usage:**
 [scan] = turtlebot.get_scan()
@@ -71,7 +77,7 @@ scatter(x,y);                               % Plot coordinates
 ```
 <a name="set_linear_angular_velocity" />
 
-### set_linear_angular_velocity
+### <u>set_linear_angular_velocity</u>
 
 Function to apply a linear and angular velocity to the robot
 
@@ -93,10 +99,12 @@ turtlebot.set_linear_angular_velocity(v,w)
 
 <a name="set_linear_velocity_radius" />
 
-### set_linear_velocity_radius
+### <u>set_linear_velocity_radius</u>
 
 Moves robot by setting a forward velocity and turning radius.
-**Usage:**turtlebot.set_linear_velocity_radius( v, r)
+
+**Usage:**
+turtlebot.set_linear_velocity_radius(v, r)
 
 **Inputs:**
 - v = linear velocity along the X axis of the robot [m/s].
@@ -112,9 +120,10 @@ Moves robot by setting a forward velocity and turning radius.
 
 <a name="drive_straight" />
 
-### drive_straight
+### <u>drive_straight</u>
 
 Let the robot drive a fixed distance at a certain speed
+
 **Usage:**
 turtlebot.drive_straight(distance, speed)
 
@@ -130,9 +139,9 @@ turtlebot.drive_straight(distance, speed)
 
 <a name="drive_arc" />
 
-### drive_arc
+### <u>drive_arc</u>
 
-Let the robot drive a fixed distance at a certain speed
+Let the robot drive a fixed distance at a certain speed.
 
 **Usage:**
 turtlebot.drive_arc(speed, angle, r)
@@ -152,7 +161,7 @@ turtlebot.drive_arc(speed, angle, r)
 
 <a name="stop" />
 
-### stop
+### <u>stop</u>
 
 Set all speeds of the robot to zero
 
@@ -164,7 +173,3 @@ turtlebot.stop()
 
 **Outputs:**
 -None
-
-```
-
-```
