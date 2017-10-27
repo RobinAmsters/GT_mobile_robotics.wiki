@@ -1,4 +1,3 @@
-**Under construction**
 # Exercise session 1 - Introduction and Dead Reckoning
 This exercise session is comprised of two parts. The goal of the first part is to familiarize you with the hardware and software that we will be using for the exercise sessions. Next, we'll take a look at one of the very first (and most basic) navigation/localization methods: dead reckoning.  Your goal is to learn what this method actually is, what its limitations are and where we can or can’t use this method. You will also learn more about “error ellipses” and how to understand them.
 
@@ -14,9 +13,10 @@ In order to be productive during this exercise session, you will have to:
 You can look at the [MATLAB documentation](http://nl.mathworks.com/help/)  for more information on the syntax. Just enter in the search field (top left corner, enter the name of the function you would like to get help for).
 
 ### Questions to hand in at the beginning of the lab
--  What is the difference between a function and a script (regular MATLAB-file)?
--  Draw the graph for an example ROS program. The goal of this program is to get data from an accelerometer, and record the times at which a collision occurs (i.e. the acceleration exceeds a certain threshold). Use the conventions for drawing a ROS graph.
--  Let’s assume a 1D movement: you are moving at 1m/s and every second, you know that you have an error of +/- 0.1m. 
+1.  What is the difference between a function and a script (regular MATLAB-file)?
+2.  What function will you use to find out how far your robot has driven ?
+3.  Draw the graph for an example ROS program. The goal of this program is to get data from an accelerometer, and record the times at which a collision occurs (i.e. the acceleration exceeds a certain threshold). Use the conventions for drawing a ROS graph.
+4.  Let’s assume a 1D movement: you are moving at 1m/s and every second, you know that you have an error of +/- 0.1m. 
   - Draw the error “ellipses” of 3 steps (1 second between each step), starting from a certain intial position. 
   - Are these still error ellipses (Or are they something else) ?  
   - What can you conclude about your position after those 3 steps? And after 10 steps (no drawing required).
