@@ -1,5 +1,43 @@
 This page contains various bits of extra material. This is mostly meant as a reference for the maintainers of the robots.
 
+# Backup and restore the SD-card
+
+To be more flexible, we will back up the root and the boot partition separately.
+
+1. Identify the location of the SD-card. Partition names will be PI_BOOT and PI_ROOT.
+
+  ```bash
+  df -h
+  ```
+
+2. Backup up boot (* the name you found in step 1. e.g., mmcblk0p1 ).
+  This should only take a short time (seconds). This will make boot.iso file in home folder. 'if' is input file, 'of' is output file, the order is NOT important.
+
+  ```bash
+  sudo dd if=/dev/sd*1 of=~/boot.iso
+  ```
+
+3. Backup up root (* the name you found in step 1, e.g. mmcblk0p2 ).
+  Takes up to 30min and will make root.iso in home folder. No feedback will be shown while the backup is happening, so don't interrupt it.
+
+  ```bash
+  sudo dd if=/dev/sd*2 of=~/root.iso
+  ```
+
+4. Copy to clean SD. Small preparation in Gparted (gui for partition manager). Make a first partition
+  on 100MB formatted to fat16. Rest is ext4. Make sure the size of your root.iso is smaller than this
+  second partition. If this is not the case, use Gparted to shrink the original SD cart, and repeat step 3. Copying root.iso can take up to 30min.
+
+  ```bash
+  sudo dd of=/dev/dev/sd*1 if=~boot.iso bs=4M
+  sudo dd of=/dev/dev/sd*2 if=~root.iso bs=4M
+  ```
+
+  ​
+
+  If your SD-card doesn't work (kernel panic), don’t use the bs=4M, but copying will be much (up to one
+  hour).
+
 # Modifications
 
 A number of modifications have been made to the platform to make it more accessible to students:
