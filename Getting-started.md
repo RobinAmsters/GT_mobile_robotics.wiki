@@ -1,8 +1,10 @@
 # Contents
-1. [Introduction](#Introduction)
-2. [Getting started](#Start)
-3. [Charging the battery](#Charging)
-4. [Shutdown](#Shutdown)
+1. [Introduction](#Introduction)  
+2. [Getting started](#Start)  
+3. [Charging the battery](#Charging)  
+4. [Shutdown](#Shutdown)  
+
+
 
 <a name="Introduction"/>
 
@@ -25,10 +27,13 @@ ROS works via a publisher-subscriber interface. Programs are broken up into smal
 
 ![](images/publish_subscribe_concept.png) 
 
+
+
 <a name="Start"/>
+
 # Getting started
 
-## Dowloading the files
+## Downloading the files
 The latest version of all code and documentation can be found on this repository. You can download all the files in this repository as a .zip file. Periodically, copies will be uploaded to Toledo as well.
 
 ![](images/download_files.jpg)
@@ -41,7 +46,10 @@ You can clone all submodules with the --recursive option:
 
 `git clone --recursive https://github.com/RobinAmsters/GT_mobile_robotics` 
 
-This will download the wiki as well, which might be useful as you will not be able to access the internet while you are connected to the Turtlebot. The documentation is written as markdown files, which you can view offline with a markdown viewer such as [typora](https://typora.io/).
+This will download the wiki as well, which might be useful as you will not be able to access the internet while you are connected to the Turtlebot. The documentation is written as markdown files, which you can view offline with a markdown viewer such as Introduction  
+Getting started  
+Charging the battery  
+Shutdown  [typora](https://typora.io/).
 
 ## Installing the software
 
@@ -58,7 +66,10 @@ Before you can make your robot do anything, you must first establish a connectio
 3. Make an SSH connection (open a putty window and connect to IP address 192.168.42.1 ) and type the following command: `bringup`
 4. You can test your connection by running a launchtest file. See the [TB_tools](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Turtlebot_GT) documentation for more information. 
 
+
+
 <a name="Charging"/>
+
 # Charging
 ## How to charge the battery
 The robot will make a warning sound when the battery is low. Use the included charger mounted on the side of the Turtlebot to charge the battery.
@@ -73,7 +84,10 @@ Should you need to remove the battery, disconnect it form the robot first. Then,
 The battery has two connectors. One for the robot, and one for the charger.
 ![](images/battery_connectors.jpg)
 
+
+
 <a name="Shutdown"/>
+
 # Shutdown
 It is very important that you shutdown the Turtlebots correctly!  Failing to do so might cause the SD card to become corrupted. Which means you can't use the robot for at least an hour (and will greatly annoy your lab responsible). Fortunately, shutting down your robot properly is quite easy:
 
