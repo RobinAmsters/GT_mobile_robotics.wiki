@@ -1,10 +1,11 @@
 # Contents
-1. <a href="#introduction">Introduction</a>
-2. <a href="#start">Getting started</a>
-3. <a href="#charging">Charging the battery</a>
-4. <a href="#shutdown">Shutdown</a>
+1. [Introduction](#Introduction)
+2. [Getting started](#Start)
+3. [Charging the battery](#Charging)
+4. [Shutdown](#Shutdown)
 
-<a name="introduction" />
+<a name="Introduction"/>
+
 # Introduction
 
 ## Turtlebot 3
@@ -24,7 +25,7 @@ ROS works via a publisher-subscriber interface. Programs are broken up into smal
 
 ![](images/publish_subscribe_concept.png) 
 
-<a name="start" />
+<a name="Start"/>
 # Getting started
 
 ## Dowloading the files
@@ -57,7 +58,7 @@ Before you can make your robot do anything, you must first establish a connectio
 3. Make an SSH connection (open a putty window and connect to IP address 192.168.42.1 ) and type the following command: `bringup`
 4. You can test your connection by running a launchtest file. See the [TB_tools](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Turtlebot_GT) documentation for more information. 
 
-<a name="charging" />
+<a name="Charging"/>
 # Charging
 ## How to charge the battery
 The robot will make a warning sound when the battery is low. Use the included charger mounted on the side of the Turtlebot to charge the battery.
@@ -72,7 +73,7 @@ Should you need to remove the battery, disconnect it form the robot first. Then,
 The battery has two connectors. One for the robot, and one for the charger.
 ![](images/battery_connectors.jpg)
 
-<a name="shutdown" />
+<a name="Shutdown"/>
 # Shutdown
 It is very important that you shutdown the Turtlebots correctly!  Failing to do so might cause the SD card to become corrupted. Which means you can't use the robot for at least an hour (and will greatly annoy your lab responsible). Fortunately, shutting down your robot properly is quite easy:
 
