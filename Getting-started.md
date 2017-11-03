@@ -4,8 +4,6 @@
 3. [Charging the battery](#Charging)  
 4. [Shutdown](#Shutdown)  
 
-
-
 <a name="Introduction"/>
 
 # Introduction
@@ -95,6 +93,6 @@ It is very important that you shutdown the Turtlebots correctly!  Failing to do 
 1. Shutdown any processes that might be running in any putty windows. Don't just close the window! You first need to shutdown the process by pressing control+C. When your cursor is blinking, you will know that you have properly stopped the proces. You can then close all windows except one.
 2. In the putty window that is still open, type the command below. If you are asked for a password, type **groupRBP**. Mind the capital letters! You will not see any stars appearing when you start typing like you may be used to. Your keys are being registered though, so just type the password and press enter
 
-  `sudo shutdown -h now` 
+  `sudo shutdown now` 
 
 3. A few seconds after the LIDAR stops spinning, it is safe to turn off the robot with the switch at the back.

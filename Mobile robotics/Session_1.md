@@ -1,5 +1,5 @@
 # Exercise session 1 - Introduction and Dead Reckoning
-This exercise session is comprised of two parts. The goal of the first part is to familiarize you with the hardware and software that we will be using for the exercise sessions. Next, we'll take a look at one of the very first (and most basic) navigation/localization methods: dead reckoning.  Your goal is to learn what this method actually is, what its limitations are and where we can or can’t use this method. You will also learn more about “error ellipses” and how to understand them.
+This exercise session is comprised of two parts. The goal of the first part is to familiarize you with the hardware and software that we will be using for the exercise sessions. Next, we'll take a look at one of the very first (and most basic) localization methods: dead reckoning.  Your goal is to learn what this method actually is, what its limitations are and where we can or can’t use this method. You will also learn more about “error ellipses” and how to understand them.
 
 ## Preparation
 In order to be productive during this exercise session, you will have to:
@@ -17,9 +17,9 @@ You can look at the [MATLAB documentation](http://nl.mathworks.com/help/)  for m
 2.  What function will you use to find out how far your robot has driven ?
 3.  Draw the graph for an example ROS program. The goal of this program is to get data from an accelerometer, and record the times at which a collision occurs (i.e. the acceleration exceeds a certain threshold). Use the conventions for drawing a ROS graph.
 4.  Let’s assume a 1D movement: you are moving at 1m/s and every second, you know that you have an error of +/- 0.1m. 
-  - Draw the error “ellipses” of 3 steps (1 second between each step), starting from a certain intial position. 
-  - Are these still error ellipses (Or are they something else) ?  
-  - What can you conclude about your position after those 3 steps? And after 10 steps (no drawing required).
+  1.  Draw the error “ellipses” of 3 steps (1 second between each step), starting from a certain intial position. 
+  2.  Are these still error ellipses (Or are they something else) ?  
+  3.  What can you conclude about your position after those 3 steps? And after 10 steps (no drawing required).
 
 ## Exercise 1
 The first exercise is to make your Turtlebot drive for 2 meters in a straight line, after which it has to stop. You are not allowed to use the function *drive_straight*. You thus need two functions to fulfill this first task: you will need one to control the actuators of the robot (go straight forward or stop) and one to check the distance you have traveled. The general scheme will be something like this:
