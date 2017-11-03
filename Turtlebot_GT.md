@@ -12,7 +12,10 @@
    - <a href="#drive_straight">drive_arc</a>
    - <a href="#stop">stop</a>
 
-<a name="Introduction"/>
+
+
+<a name="Introduction" />
+
 # Introduction
 
 The MATLAB Robotics System Toolbox already lowers the barrier to entry for robotics programming considerably. It enables communication to ROS-based robots without the need for a full installation of ROS on your computer. This means that you don't need a separate partition, and don't have to learn Linux. However, it still requires knowledge of ROS and python or C++, which can take a while to master. Seeing as there are only three lab sessions in the mobile robotics course, an additional MATLAB toolbox was developed for this course called '*TB_tools*'. This toolbox sits on top of the Robotics System Toolbox, and provides an additional layer of abstraction. With this abstraction comes some restriction though, as functionality is much more limited. However, it contains everything you need for this course. Below you will find documentation for the files in the toolbox. It is good practice to end your program with:
@@ -23,17 +26,20 @@ rosshutdown
 
 This will properly shutdown the ROS master on your PC.
 
-<a name="Launchtest"/>
+<a name="Launchtest" />
+
 # Launchtest files
 
 Inside the toolbox you will find two files to test the configuration of your robot. The file '*launchtest_robot.m*' will check if communication between MATLAB, the raspberry pi and the motors of the robot is working properly. Your robot will drive forwards for a number of seconds, so make sure it is in a safe location !  The file '*launchtest_LIDAR.m*' will test if you can communicate with the LIDAR sensor. The robot will not drive this time. Instead, you will see the distance measurements in a plot.
 
-<a name="Stop"/>
+<a name="Stop" />
+
 # stop_robot
 
 Sometimes your program will encounter an error while your robot is still driving. Should the program be stuck in an infinite loop, you can stop its execution by pressing control+c is the command window (you might have to do this a few times or hold the keys down for a while). Then, you can type stop_robot in the command window to set all the speeds of the robot to 0. 
 
-<a name="TB_GT"/>
+<a name="TB_GT" />
+
 # Turtlebot_GT
 
 The main functionality of the toolbox is contained inside this class definition. You can make a new Turtlebot object by:
@@ -48,7 +54,7 @@ Below you will find documentation for the different functions. This documentatio
 help turtlebot.drive_straight
 ```
 
-Will show documentation for the drive_straigth function.
+will show documentation for the drive_straigth function.
 
 <a name="get_odometry" />
 
