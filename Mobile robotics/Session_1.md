@@ -6,7 +6,7 @@ In order to be productive during this exercise session, you will have to:
 
 - Read the [getting started page](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Getting-started)
 - Read the [turtlebot toolbox documentation](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Turtlebot_GT)
-- Study the part of “dead reckoning” of your course. Understanding the concept of error ellipses is important for this exercise session.
+- Study the part of “dead reckoning” of your course. Understanding the concept of error ellipses is important for this exercise session. An introductory text can be found on Toledo.
 - Understand the basics of MATLAB functions and their difference compared to scripts
 - Learn/revise the syntax in MATLAB: functions, if-statements, for-loops and while loops.
 
