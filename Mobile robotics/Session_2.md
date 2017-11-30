@@ -1,4 +1,4 @@
-**Under construction**
+****
 # Exercise session 2 - Kalman filter
 The goal of this exercise session is to look at some practical applications of a Kalman filter. In the first part, you will design a linear filter. You will also take a look at an Extended Kalman filter in the context of mobile robot localization.
 
@@ -12,7 +12,7 @@ In order to be productive during this exercise session, you will have to:
 
 ### Questions to hand in at the beginning of the lab
 1. Write down the Kalman filter equations, both the prediction and the measurement step.
-2. Write down the covariance matrix of the noise on the position and velocity prediction step knowing the standard deviation is 0,1 [m] and 0,5 [m/s].
+2. Write down the covariance matrix of the noise on the position and velocity prediction step, knowing that the standard deviation is 0,1 [m] and 0,5 [m/s].
 3. What is the dimension of the H matrix in the Kalman filter equations when there are 3 states, 2 measurement and 1 input ?
 4. Write down the non-linear prediction model equation for a mobile robot with states x, y and theta.
 5. Write down the non-linear measurement model equation for a mobile robot with range and angle measurements.
@@ -40,4 +40,15 @@ Edit the file “[ExerciseSession2_2.m](https://github.com/RobinAmsters/GT_mobil
 
 1. The initial state estimate of the previous exercise
 2. The uncertainty on the distance and bearing angle are 0,1 [cm] and 0,1 [rad].
-3. Save the figure.
+3. Save the figure and compare it to the previous one.
+
+## Exercise 5
+
+In this final exercise we will use the Rurtlebot to build a map, and then localize ourselves on this map with a Kalman filter. The prediction step is based on odometry values, if we only used the prediction step, then this would be the same as dead reckoning. In the update step, laser scans are matched to the previously built map. This is done by a particle filter (more specifically, an adaptive monte carlo filter). In some regards it is similar to the Kalman filter, but for the purpose of this exercise session, you can look at it as a GPS. The pose values (position and orientation) from both odometry and particle filter are fused by a Kalman filter. In order 
+
+1. Place your robot in an initial position that you can easily (approximately) remember and where you have some space to drive around.
+2. Run the file 'build_map.m'. This will make your robot drive a square and map the environment. The map will be saved in your working directory as 'map.mat' You can change the size depending on the amount of free space you have.
+3. Run the file 'KF_localization.m'. Should the map not be found, then you can either move it to the current working directory, or manually navigate to it and load it in your workspace.
+
+Take a look at the output and compare the position estimates of dead reckoning, particle filter and Kalman filter. Try changing the parameters of the filter to see how the behaviour changes.
+
