@@ -1,4 +1,3 @@
-**Under construction**
 # Exercise session 3 - Path planning + Reactive navigation
 The goal of the first part of this exercise session is to quickly see the differences between 4 popular path planning methods: Bug2, distance transform, Voronoi Diagram and D* (Dstar). Each of those path planners have their advantages and disadvantages in different situations. After this session, you should be capable of differentiating the 4 path planning methods and know their applications.
 
@@ -8,18 +7,18 @@ In the second part you will implement a planning algorithm for a robot to comple
 In order to be productive during this exercise session, you will have to:
 
 - Read in the specific part of theory in the book 'Robotics, vision and Control' by Peter Corke.
-	- 5 – intro
-	- 5.1 Reactive Navigation
-	- 5.2 Map-Based Planning (not 5.2.4)
+  - 5 – intro
+  - 5.1 Reactive Navigation
+  - 5.2 Map-Based Planning (not 5.2.4)
 - Have the Toolbox ‘rvctools’ available on your computer
 - Learn / rehearse the Finite-state machine programming method
 - Learn the syntax in MATLAB for: switch cases and Boolean operations (or, and)
 
 ### Questions to hand in at the beginning of the lab
 1. Given the map shown in the figure below. Try to implement the 4 different path planning algorithms.
-	- Which algorithm will take this terrain change into account ?
-	- Try to find different scenarios were the “roughness” of this terrain plays a role.
-	- Which of these path planning methods will result in the longest/shortest path?
+  - Which algorithm will take this terrain change into account ?
+  - Try to find different scenarios were the “roughness” of this terrain plays a role.
+  - Which of these path planning methods will result in the longest/shortest path?
 
 ![](https://imgur.com/7JcQAkt.jpg) 
 
@@ -38,8 +37,8 @@ startup_PathPlanning is located in rvctools (Corke simulation library). Run it t
 3. Use the Voronoi Diagram algorithm. What is the strategy behind this path planning?
 #### D*
 4. Finally, try out the D* algorithm. This algorithm is a bit more complex, because you can put different cost of crossing a unit square in this planner. If you take the default values of a terrain crossing cost, this planner will give you exactly the same path as the distance transform. But this algorithm becomes more interesting when you can recalculate a planning, given a change in the terrain cost.
-a. Try making a large change in the map. Make a rectangle on the current path a high cost value, or a rectangle outside the path a small so that it can potentially change the optimal path. Note that you will have to charge the path planner again if you want to undue a change in terrain cost, all changes are added and saved until you quite a specific path planner. What can you conclude on the path planning time?
-b. Try making a small modification (negligible impact on the current optimal path, extreme example, set cost to default!). What can you conclude on the path planning time?
+  a. Try making a large change in the map. Make a rectangle on the current path a high cost value, or a rectangle outside the path a small so that it can potentially change the optimal path. Note that you will have to charge the path planner again if you want to undue a change in terrain cost, all changes are added and saved until you quite a specific path planner. What can you conclude on the path planning time?
+  b. Try making a small modification (negligible impact on the current optimal path, extreme example, set cost to default!). What can you conclude on the path planning time?
 
 ## Exercise 2
 Now that you have analyzed the individual path planner and understand their basic strategy, let’s take a step further and compare them in a real life situation!
@@ -48,12 +47,11 @@ Now that you have analyzed the individual path planner and understand their basi
 3. The Distance transform and the D* algorithm generally have the same path as output. Can you imagine a situation where using the D* algorithm becomes more interesting than the distance transform? Which capability should the robot have to apply this?
 
 ## Exercise 3
-A security firm has hired you as main engineer to develop a new security robot. This robot has to guard a certain perimeter, by following a continuous wall. It has to be capable to find a wall and then just keep following it. Because this robot has to be able to be used at different places, you can’t program a certain path. The only thing you can be sure of is that there are no walls or obstacles inside the perimeter you have to guard. Because this is merely a test phase, this security firm has given you an iRobot Roomba, which the CEO used until now as a vacuum cleaner for his office. 
-A programmer has already written a new set of functions for you, available in MATLAB code 1.  It is your job now to combine these functions, in a state machine (the switch case in MATLAB) and to find the logical relationship between all those function, to achieve this desired wall following behavior. Each functions represents a state in which the robot can enter. All states should be used.
+A security firm has hired you as main engineer to develop a new security robot. This robot has to guard a certain perimeter, by following a continuous wall. It has to be capable to find a wall and then just keep following it. Because this robot has to be able to be used at different places, you can’t program a certain path. The only thing you can be sure of is that there are no walls or obstacles inside the perimeter you have to guard. Because this is merely a test phase, this security firm has given you a Turtlebot.
+
+A programmer has already written a new set of functions for you, available in the MATLAB code below.  It is your job now to combine these functions, in a state machine (case switcher in MATLAB) and to find the logical relationship between all those function, to achieve this desired wall following behavior. Each functions represents a state in which the robot can enter. All states should be used. Tip: start by drawing the relation between the states first.
 
 ``` matlab
-function finite_state_machine(robot)
-%% Parameters
 currentState='findWall';
 v=$;
 r=$;
@@ -101,10 +99,9 @@ while true
             end
             
         otherwise
-            setFwdVelRadius(Robot,0,inf)
+            turtlebot.stop()
             disp('error, unknown state, break'); % this will never happen...
             break;
     end
-end
 end
 ```
