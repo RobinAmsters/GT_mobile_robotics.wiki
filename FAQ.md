@@ -1,1 +1,30 @@
-No frequently asked questions are available yet. If you encounter a problem, you can [submit an issue](https://github.com/RobinAmsters/GT_mobile_robotics/issues).
+## Frequently occurring problems
+
+### Cannot connect to ROS master
+```
+Error using Turtlebot_GT (line xx)
+Cannot connect to ROS master at http://192.168.42.1:11311. Check the specified address or hostname.
+```
+This error signifies that MATLAB cannot connect to the ROS master on the turtlebot. Check that:
+- You are connected to Turtlebot_xx wifi
+- You typed 'bringup' via SSH or putty 
+- The bringup command is still running (no cursor in terminal)
+
+If all of the above solutions fail, try stopping (CTRL+C) and restarting the ROS master on the Turtlebot.
+
+### Undefined function or variable 
+
+```
+Undefined function or variable 'xxx'
+```
+
+Make sure that:
+
+- All variables are declared before they are called in your code
+- All required files are on your MATLAB search path path
+
+
+
+### Other problems
+
+If you encounter a problem which has not been answered here, you can [submit an issue](https://github.com/RobinAmsters/GT_mobile_robotics/issues).
