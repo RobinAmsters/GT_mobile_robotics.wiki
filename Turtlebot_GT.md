@@ -58,12 +58,12 @@ will show documentation for the drive_straigth function.
 
 <a name="get_odometry" />
 
-## get_Odometry
+## get_odometry
 
 Return distance driven and angle turned since the last call to this function. 
 
 **Usage:**
-[ds,dth] = turtlebot.get_Odometry()
+[ds,dth] = turtlebot.get_odometry()
 
 **Inputs**:
    - None
