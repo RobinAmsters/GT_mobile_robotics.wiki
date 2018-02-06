@@ -1,8 +1,8 @@
 # Contents
 1. [Introduction](#Introduction)  
 2. [Getting started](#Start)  
-3. [Charging the battery](#Charging)  
-4. [Shutdown](#Shutdown)  
+3. [Shutdown](#Shutdown)  
+4. [Charging the battery](#Charging)  
 
 <a name="Introduction"/>
 
@@ -90,9 +90,25 @@ Before you can make your robot do anything, you must first establish a connectio
 
 
 
+
+<a name="Shutdown"/>
+
+# Shutdown
+
+It is very important that you shutdown the Turtlebots correctly!  Failing to do so might cause the SD card to become corrupted. Which means you can't use the robot for at least an hour (and will greatly annoy your lab responsible). Fortunately, shutting down your robot properly is quite easy:
+
+1. Shutdown any processes that might be running in any putty windows. Don't just close the window! You first need to shutdown the process by pressing control+C. When your cursor is blinking, you will know that you have properly stopped the proces. You can then close all windows except one.
+
+2. In the putty window that is still open, type the command below. If you are asked for a password, type **groupRBP**. Mind the capital letters! You will not see any stars appearing when you start typing like you may be used to. Your keys are being registered though, so just type the password and press enter
+
+   `sudo shutdown now` 
+
+3. A few seconds after the LIDAR stops spinning, it is safe to turn off the robot with the switch at the back.
+
 <a name="Charging"/>
 
 # Charging
+
 ## How to charge the battery
 The robot will make a warning sound when the battery is low. Use the included charger mounted on the side of the Turtlebot to charge the battery.
 
@@ -107,16 +123,3 @@ The battery has two connectors. One for the robot, and one for the charger.
 ![](images/battery_connectors.jpg)
 
 
-
-<a name="Shutdown"/>
-
-# Shutdown
-It is very important that you shutdown the Turtlebots correctly!  Failing to do so might cause the SD card to become corrupted. Which means you can't use the robot for at least an hour (and will greatly annoy your lab responsible). Fortunately, shutting down your robot properly is quite easy:
-
-
-1. Shutdown any processes that might be running in any putty windows. Don't just close the window! You first need to shutdown the process by pressing control+C. When your cursor is blinking, you will know that you have properly stopped the proces. You can then close all windows except one.
-2. In the putty window that is still open, type the command below. If you are asked for a password, type **groupRBP**. Mind the capital letters! You will not see any stars appearing when you start typing like you may be used to. Your keys are being registered though, so just type the password and press enter
-
-  `sudo shutdown now` 
-
-3. A few seconds after the LIDAR stops spinning, it is safe to turn off the robot with the switch at the back.
