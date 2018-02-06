@@ -27,6 +27,20 @@ ROS works via a publisher-subscriber interface. Programs are broken up into smal
 
 
 
+## Software setup
+
+The mobile robotics courses at Group T are too limited to make use of a full ROS installation. This would require learning the basics of Linux, python or c++ and finally ROS itself. To reduce this steep learning curve, some abstraction layers have been built on top of ROS.
+
+![](images/TB_GT_software.png) 
+
+Both your computer and the raspberry pi on the Turtlebot have an operating system (OS). In the case of your PC, this is most likely windows, although Linux is supported as well. macOS is not supported, but experience learns us that it should work as well. The OS of the raspberry pi is a lightweight distribution of Linux, which is required to run ROS. 
+
+The [Robotics System Toolbox](https://nl.mathworks.com/products/robotics.html) together with the [Turtlebot Support Package](https://www.mathworks.com/hardware-support/turtlebot.html) enables you to write control programs for the Turtlebot with MATLAB. In the background, MATLAB will run a process similar to a  'roscore' (central process that manages nodes and topics) on your pc. This roscore will connect to the roscore on the pi, which acts as a slave. One additional layer has been built on top of the Robotics System Toolbox, which is tailor made for Group T courses. This layer is called TB_tools, and documentation can be found on [the wiki](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Turtlebot_GT).
+
+After booting the raspberry pi, you need to start a roscore once before you can connect to it on your PC, as this does not happen automatically. You will need a special program that lets you execute terminal commands on the pi from your PC (this process is explained in more detail in the next section).
+
+Finally, there exists also a toolbox which we will only use for simulation purposes. This toolbox is called *rvctools*, and is used extensively in the book *robotics vision and control* by Peter Corke. 
+
 <a name="Start"/>
 
 # Getting started
