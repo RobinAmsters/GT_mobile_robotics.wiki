@@ -62,23 +62,23 @@ This will download the wiki as well, which might be useful as you will not be ab
 
 ## Installing the software
 
-The required software depends on the subject you are taking:
+ Besides the toolboxes, the following software is required :
 
-- **Mobile robotics**: As this course only has three lab sessions, we will use a simplified software setup. You will need:
+- **MATLAB**. If you do not already have this installed then follow the instructions on the [ICTS page](https://icts.kuleuven.be/sc/software/matlab). 
 
-  - MATLAB. If you do not already have this installed then follow the instructions on the [ICTS page](https://icts.kuleuven.be/sc/software/matlab). 
+- **'Robotics System Toolbox'**: To install this when your MATLAB install is already complete, go to the tab 'apps', select 'get more apps' and look for the robotics system toolbox in the search bar. Verify that you still have a license if you installed the toolbox a while ago (for example together with your MATLAB install last year). Type 
 
-  - You will also need to install the '*Robotics System Toolbox*' and the  '*Robotics System Toolbox Support Package for TurtleBot based Robots*'. To install this when your MATLAB install is already complete, go to the tab 'apps', select 'get more apps' and look for the robotics system toolbox in the search bar. Verify that you still have a license if you installed the toolbox a while ago (for example together with your MATLAB install last year). Type 
+  ```matlab
+  license('checkout','Robotics_System_Toolbox')
+  ```
 
-    ```matlab
-    license('checkout','Robotics_System_Toolbox')
-    ```
+  If the result is 1, then your installation is ok. If not, you have to renew your license. To do this, go to your 'home' tab and select 'help'. From the dropdown menu, select 'licensing' -> 'update current licenses'. Click the 'update' button in the dialog window that appears and click 'yes' when asked to  override the existing license.
 
-    If the result is 1, then your installation is ok. If not, you have to renew your license. To do this, go to your 'home' tab and select 'help'. From the dropdown menu, select 'licensing' -> 'update current licenses'. Click the 'update' button in the dialog window that appears and click 'yes' when asked to  override the existing license.
+- **'Robotics System Toolbox Support Package for TurtleBot based Robots'.** Installation is similar to the Robotics System Toolbox.
 
-  -  Finally, if you are using windows as your operating system, you will also need the program [putty](http://www.putty.org/) to establish an SSH connection.
+-  Finally, if you are using windows as your operating system, you will also need the program **[putty](http://www.putty.org/)** to establish an SSH connection.
 
-- **Embedded control systems and thesis** : This requires a full installation of ROS. First you will have to install [ubuntu](https://help.ubuntu.com/community/Installation/FromUSBStickQuick). We will use the 'kinetic' distribution of ROS, installation instructions can be found [here](http://wiki.ros.org/kinetic/Installation/Ubuntu). 
+When starting MATLAB, check that the required files (TB_tools, exercise templates and possibly rvc_tools)
 
 ## Establishing connection
 Before you can make your robot do anything, you must first establish a connection between your computer and the raspberry pi of the Turtlebot.  In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'.  
