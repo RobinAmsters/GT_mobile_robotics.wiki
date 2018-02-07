@@ -28,9 +28,10 @@
 
 ## Instructions per session
 
-During most sessions, you will be working 
+During most sessions, you will be working on the [assignment](#Assignment) of the experiences. However, a number of sessions are reserved for exercises that will help you gain insight in the necessary concepts.
 
-
+- [Session 1: Introduction](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Session_1)
+- [Session ?: Kalman Filter](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Session_2)
 
 <a name="Assignment"/>
 
