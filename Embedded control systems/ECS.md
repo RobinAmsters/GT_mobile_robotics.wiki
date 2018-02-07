@@ -59,11 +59,6 @@ Once you have identified the transfer function of the motors, you can it to desi
 
 You are now able to control the speed of the individual wheels of the robot. The next step is to translate this to a forward speed (v) and a rotational speed (w) of the robot.  Your controller will then take v and w as an input, and internally translate this to commands to the left and right wheel. 
 
-Key questions:
-
-- What type of controller ?
-- How to decide controller parameters ?
-
 <a name="M3"/>
 
 ### Milestone 3: Distance control
