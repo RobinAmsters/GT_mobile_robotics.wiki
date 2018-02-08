@@ -4,6 +4,7 @@
 2. [Launchtest](#Launchtest)  
 3. [stop_robot](#Stop)  
 4. [Turtlebot_GT](#TB_GT)  
+   - <a href="#get_battery_voltage">get_battery_voltage</a>
    - <a href="#get_odometry">get_odometry</a>
    - <a href="#get_scan">get_scan</a>
    - <a href="#set_linear_angular_velocity">set_linear_angular_velocity</a>
@@ -55,6 +56,26 @@ help turtlebot.drive_straight
 ```
 
 will show documentation for the drive_straigth function.
+
+
+
+<a name="get_battery_voltage" />
+
+## get_battery_voltage
+
+Return battery voltage of the Turtlebot
+
+**Usage:**
+
+V_battery = turtlebot.get_battery_voltage()
+
+**Inputs**:
+
+- None
+
+**Outputs**:
+
+- V_battery = battery voltage [V]
 
 <a name="get_odometry" />
 
