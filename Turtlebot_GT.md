@@ -65,9 +65,7 @@ will show documentation for the drive_straigth function.
 
 Return battery voltage of the Turtlebot
 
-**Usage:**
-
-V_battery = turtlebot.get_battery_voltage()
+**Usage**: V_battery = turtlebot.get_battery_voltage()
 
 **Inputs**:
 
