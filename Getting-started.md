@@ -62,7 +62,7 @@ This will download the wiki as well, which might be useful as you will not be ab
 
 ## Installing the software
 
- Besides the toolboxes, the following software is required :
+ Because of the many abstration layers, some setup before you can get started with the robots. Besides the toolboxes that you can download from the repository or on Toledo, the following software is required :
 
 - **MATLAB**. If you do not already have this installed then follow the instructions on the [ICTS page](https://icts.kuleuven.be/sc/software/matlab). 
 
@@ -78,7 +78,7 @@ This will download the wiki as well, which might be useful as you will not be ab
 
 -  Finally, if you are using windows as your operating system, you will also need the program **[putty](http://www.putty.org/)** to establish an SSH connection.
 
-When starting MATLAB, check that the required files (TB_tools, exercise templates and possibly rvc_tools)
+When starting MATLAB, check that the required files that you downloaded on github or Toledo (TB_tools, exercise templates and possibly rvc_tools) are on your MATLAB search path. Navigate to the top most directory by using the folder view on the right -> right click -> add to path -> selected folders and subfolders.
 
 ## Establishing connection
 Before you can make your robot do anything, you must first establish a connection between your computer and the raspberry pi of the Turtlebot.  In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'.  
