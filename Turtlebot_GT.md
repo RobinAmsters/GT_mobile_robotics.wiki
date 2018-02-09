@@ -5,6 +5,7 @@
 3. [stop_robot](#Stop)  
 4. [Turtlebot_GT](#TB_GT)  
    - <a href="#get_battery_voltage">get_battery_voltage</a>
+   - <a href="#get_encoder_counts">get_encoder_counts</a>
    - <a href="#get_odometry">get_odometry</a>
    - <a href="#get_scan">get_scan</a>
    - <a href="#set_linear_angular_velocity">set_linear_angular_velocity</a>
@@ -74,6 +75,23 @@ Return battery voltage of the Turtlebot
 **Outputs**:
 
 - V_battery = battery voltage [V]
+
+<a name="get_encoder_counts" />
+
+## get_encoder_counts
+
+Returns left and right encoder counter values.   WARNING: occasionaly this value, which is an 12 bit integer, overflows. Causing very large discontinuities in wheel speed calculations
+
+**Usage**: [enc_left, enc_right] = turtlebot.get_encoder_counts()
+
+**Inputs**:
+
+- None
+
+**Outputs**:
+
+- enc_left = left encoder counter value [tics]
+- enc_right = right encoder counter value [tics]
 
 <a name="get_odometry" />
 
