@@ -8,6 +8,7 @@
    - <a href="#get_encoder_counts">get_encoder_counts</a>
    - <a href="#get_odometry">get_odometry</a>
    - <a href="#get_scan">get_scan</a>
+   - <a href="#set_wheel_speeds">set_wheel_speeds</a>
    - <a href="#set_linear_angular_velocity">set_linear_angular_velocity</a>
    - <a href="#set_linear_velocity_radius">set_linear_velocity_radius</a>
    - <a href="#drive_straight">drive_straight</a>
@@ -130,6 +131,27 @@ scan = turtlebot.get_scan();                % Get LIDAR scan data
 [x,y]=pol2cart(scan.Angles,scan.Ranges);    % Convert to Carthesian coordinates
 scatter(x,y);                               % Plot coordinates
 ```
+
+
+<a name="set_wheel_speeds" />
+
+## set_wheel_speeds
+
+Set the rotational speed of the left and right wheel
+
+**Usage:**
+turtlebot.set_wheel_speeds(W_R, W_L)
+
+**Inputs:**
+
+- W_R = rotational speed of right wheel [rad/s]. A positive value results in clockwise rotation. A negative value results in counterclockwise rotation.
+
+- W_L = rotational speed of left wheel [rad/s]. A positive value results in clockwise rotation. A negative value results in counterclockwise rotation.
+
+**Outputs:**
+
+- None
+
 <a name="set_linear_angular_velocity" />
 
 ## set_linear_angular_velocity
