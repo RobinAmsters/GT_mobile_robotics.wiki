@@ -66,7 +66,15 @@ This will download the wiki as well, which might be useful as you will not be ab
 
 - **MATLAB**. If you do not already have this installed then follow the instructions on the [ICTS page](https://icts.kuleuven.be/sc/software/matlab). 
 
-- **'Robotics System Toolbox'**: To install this when your MATLAB install is already complete, go to the tab 'apps', select 'get more apps' and look for the robotics system toolbox in the search bar. Verify that you still have a license if you installed the toolbox a while ago (for example together with your MATLAB install last year). Type 
+- **'Robotics System Toolbox'**: To install this when your MATLAB install is already complete, go to the tab 'apps', select 'get more apps' and look for the robotics system toolbox in the search bar. Deselect all options in 'Filter by Type' on the left hand side if you cant find it:
+
+  ​
+
+   ![](images/filter_by_type.jpg)
+
+  ​
+
+  Verify that you still have a license if you installed the toolbox a while ago (for example together with your MATLAB install last year). Type 
 
   ```matlab
   license('checkout','Robotics_System_Toolbox')
@@ -76,9 +84,25 @@ This will download the wiki as well, which might be useful as you will not be ab
 
 - **'Robotics System Toolbox Support Package for TurtleBot based Robots'.** Installation is similar to the Robotics System Toolbox.
 
--  Finally, if you are using windows as your operating system, you will also need the program **[putty](http://www.putty.org/)** to establish an SSH connection.
+- '**Robotics System Toolbox Interface for ROS Custom Messages**': Installation is initially similar to the other two MATLAB toolboxes. After installing the toolbox itself, you need to generate some MATLAB files that will allow you to process the non-standard messages from the Turtlebot. You only need to do this process once.
 
-When starting MATLAB, check that the required files that you downloaded on github or Toledo (TB_tools, exercise templates and possibly rvc_tools) are on your MATLAB search path. Navigate to the top most directory by using the folder view on the right -> right click -> add to path -> selected folders and subfolders.
+  1. Make sure all files from the 'common' directory located in the 'GT_mobile_robotics' folder are on you MATLAB search path (right click in the folder navigation window on the left -> add to path -> selected folders and subfolders)
+  2. Run the file 'generate_messages.m' located in the 'common' folder. You will get some orange warnings, this is normal and you can ignore them.
+  3. Follow the steps in the MATLAB command window:
+     1. Edit the javaclasspath.txt file (you can open it by clicking on the name in the command window) and add the file location printed below the first step.
+     2. Add the custom message folder to the MATLAB path (permanently) by executing the two commands below the second step.
+     3. Restart MATLAB and verify that you can use the custom messages.  If the command `rosmsg('show','turtlebot3_msgs/SensorState')` does not give an error, then you did everything correctly.
+
+  To check if installation of the built-in toolboxes was done correctly, go to apps -> more apps and search for 'robotics system toolbox'. If you see a green arrow with the word 'installed' at the toolbox picture, then installation was successful. 
+
+  ![](images/toolboxes.jpg)
+
+
+- Finally, if you are using windows as your operating system, you will also need the program **[putty](http://www.putty.org/)** to establish an SSH connection.
+
+When starting MATLAB, check that the required files that you downloaded on github or Toledo (TB_tools, exercise templates and possibly rvc_tools) are on your MATLAB search path. Navigate to the top most directory by using the folder view on the right -> right click -> add to path -> selected folders and subfolders.  
+
+
 
 ## Establishing connection
 Before you can make your robot do anything, you must first establish a connection between your computer and the raspberry pi of the Turtlebot.  In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'.  
