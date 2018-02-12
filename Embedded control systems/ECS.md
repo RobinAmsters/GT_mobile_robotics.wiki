@@ -41,6 +41,12 @@ The overall assignment of the experiences is to follow the spiral at campus Grou
 
 Grading is based on a milestone system. This means that the overall assignment is broken up into parts, each of which can grant a percentage of your total grade. After completing one of these parts, the teacher will check your progress, and give a pass/fail on the current milestone. A pass allows you to progress to the next milestone, a fail means that your current work is not sufficient yet, and you should spend some more time on the current milestone.
 
+The overall control loop is shown in the figure below, the following sections will explain the different parts in more detail.
+
+![](../images/control_loop.png) 
+
+
+
 <a name="M1"/>
 
 ### Milestone 1: Motor model identification
