@@ -1,5 +1,3 @@
-*Under construction*
-
 # Embedded Control Systems: Experiences
 
 ## Contents
