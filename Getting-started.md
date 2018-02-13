@@ -1,6 +1,9 @@
 # Contents
 1. [Introduction](#Introduction)  
 2. [Getting started](#Start)  
+   1. [Downloading the files](#Download)  
+   2. [Installing the software](#Install)  
+   3. [Establishing connection](#Connect)  
 3. [Shutdown](#Shutdown)  
 4. [Charging the battery](#Charging)  
 
@@ -45,6 +48,8 @@ Finally, there exists also a toolbox which we will only use for simulation purpo
 
 # Getting started
 
+<a name="Download"/>
+
 ## Downloading the files
 The latest version of all code and documentation can be found on this repository. You can download all the files in this repository as a .zip file. Periodically, copies will be uploaded to Toledo as well.
 
@@ -59,6 +64,8 @@ You can clone all submodules with the --recursive option:
 `git clone --recursive https://github.com/RobinAmsters/GT_mobile_robotics` 
 
 This will download the wiki as well, which might be useful as you will not be able to access the internet while you are connected to the Turtlebot. The documentation is written as markdown files, which you can view offline with a markdown viewer such as [typora](https://typora.io/).
+
+<a name="Install"/>
 
 ## Installing the software
 
@@ -104,7 +111,7 @@ This will download the wiki as well, which might be useful as you will not be ab
 
 When starting MATLAB, check that the required files that you downloaded on github or Toledo (TB_tools, exercise templates and possibly rvc_tools) are on your MATLAB search path. Navigate to the top most directory by using the folder view on the right -> right click -> add to path -> selected folders and subfolders.  
 
-
+<a name="Connect"/>
 
 ## Establishing connection
 Before you can make your robot do anything, you must first establish a connection between your computer and the raspberry pi of the Turtlebot.  In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'.  
