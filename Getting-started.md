@@ -86,6 +86,8 @@ This will download the wiki as well, which might be useful as you will not be ab
 
 - '**Robotics System Toolbox Interface for ROS Custom Messages**': Installation is initially similar to the other two MATLAB toolboxes. After installing the toolbox itself, you need to generate some MATLAB files that will allow you to process the non-standard messages from the Turtlebot. You only need to do this process once.
 
+  ![](images/msg_gen.jpg)
+
   1. Make sure all files from the 'common' directory located in the 'GT_mobile_robotics' folder are on you MATLAB search path (right click in the folder navigation window on the left -> add to path -> selected folders and subfolders)
   2. Run the file 'generate_messages.m' located in the 'common' folder. You will get some orange warnings, this is normal and you can ignore them.
   3. Follow the steps in the MATLAB command window:
