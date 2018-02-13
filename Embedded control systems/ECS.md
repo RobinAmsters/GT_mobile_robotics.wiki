@@ -19,8 +19,8 @@
 ## Guidelines
 
 - Be careful with the robots. These are brand new and a lot of time has gone into getting them ready for teaching. Accidents happen of course, but notify the lab responsible when these happen.
-- Make sure the robots are charging after use. Otherwise the next group might not be able use them.
 - Shutdown the robots properly after use. See the [getting started page](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Getting-started#shutdown) for shutdown instructions.
+- Make sure the robots are charging after use. Otherwise the next group might not be able use them. Charging instructions are on the [getting started](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Getting-started#Charging) page as well.
 
 
 
