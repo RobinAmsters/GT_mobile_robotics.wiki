@@ -117,11 +117,13 @@ When starting MATLAB, check that the required files that you downloaded on githu
 Before you can make your robot do anything, you must first establish a connection between your computer and the raspberry pi of the Turtlebot.  In this scenario, your computer will be the 'master' or 'remote' pc, and the Turtlebot computer will be the 'slave'.  
 
 1. Flip the switch at the back of the Turtlebot to turn it on. 
-2. Then, on the remote PC (master) connect to the Turtlebot 3 wifi (password = groupRBP)
-3. Make an SSH connection (open a putty window and connect to IP address 192.168.42.1 ) and type the following command: `bringup`
-4. You can test your connection by running a launchtest file. See the [TB_tools](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Turtlebot_GT) documentation for more information. 
-
-
+2. On the remote PC (master) connect to the Turtlebot 3 wifi (password = groupRBP)
+3. Make an SSH connection:
+   1. Open a putty window and connect to IP address 192.168.42.1
+   2. username: rosberrypi
+   3. password: groupRBP
+4. Start a rosmaster on the pi by typing the following command in the putty window: `bringup`
+5. You can test your connection by running a launchtest file. See the [TB_tools](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Turtlebot_GT) documentation for more information. 
 
 
 <a name="Shutdown"/>
