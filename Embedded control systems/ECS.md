@@ -40,9 +40,7 @@ Grading is based on a milestone system. This means that the overall assignment i
 
 The overall control loop is shown in the figure below, the following sections will explain the different parts in more detail.
 
-![](../images/control_loop.png) 
-
-
+![control loop](images/control_loop.png) 
 
 <a name="M1"/>
 
