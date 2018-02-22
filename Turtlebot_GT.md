@@ -57,13 +57,42 @@ Below you will find documentation for the different functions. This documentatio
 help turtlebot.drive_straight
 ```
 
-will show documentation for the drive_straigth function.
+will show documentation for the drive_straigth function. 
 
+<a name="Properties" />
 
+## Properties
+
+The Turlebot_GT class has a number of usefull properties:
+
+-      ip: IP address of the robot. By default this should be 192.168.42.1
+-      turtlebot: turtlebot object from the MATLAB ROS toolbox. You can use this to acces the functions from the Turtlebot Support Package, but you will rarely need thos.
+-      vel_pub: publisher object for the /cmd_vel node
+-      vel_msg:  Twist message that gets published by the velocity publisher
+-      odom_prev: Previous position
+-      sensor_sub: Subscriber to sensor state
+-      timeout: Number of seconds to wait for ros messages
+-      R: Wheel radius [m], default = 0.033
+-      B: Wheelbase [m], default = 0.16
+-      tick_to_rad: Conversion factor for ticks to radians [rad/tick], default = 0.001533981 
+
+You can access any of these properties after making a Turtlebot_GT object. For example to access the wheel radius:
+
+```matlab
+ip = '192.168.42.1';          
+turtlebot = Turtlebot_GT(ip);
+R = turtlebot.R
+```
+
+<a name="Functions" />
+
+## Functions 
+
+Besides properties, the Turtlebot_GT class also comes with a number of built in functions that you can use to send or receive data to and from the robot.
 
 <a name="get_battery_voltage" />
 
-## get_battery_voltage
+###  get_battery_voltage
 
 Return battery voltage of the Turtlebot
 
@@ -79,7 +108,7 @@ Return battery voltage of the Turtlebot
 
 <a name="get_encoder_counts" />
 
-## get_encoder_counts
+### get_encoder_counts
 
 Returns left and right encoder counter values.   WARNING: occasionaly this value, which is an 12 bit integer, overflows. Causing very large discontinuities in wheel speed calculations
 
@@ -96,7 +125,7 @@ Returns left and right encoder counter values.   WARNING: occasionaly this value
 
 <a name="get_odometry" />
 
-## get_odometry
+### get_odometry
 
 Return distance driven and angle turned since the last call to this function. 
 
@@ -112,7 +141,7 @@ Return distance driven and angle turned since the last call to this function.
 
 <a name="get_scan" />
 
-## get_scan
+### get_scan
 
 Get data from laser scanner.
 
@@ -135,7 +164,7 @@ scatter(x,y);                               % Plot coordinates
 
 <a name="set_wheel_speeds" />
 
-## set_wheel_speeds
+### set_wheel_speeds
 
 Set the rotational speed of the left and right wheel
 
@@ -154,7 +183,7 @@ turtlebot.set_wheel_speeds(W_R, W_L)
 
 <a name="set_linear_angular_velocity" />
 
-## set_linear_angular_velocity
+### set_linear_angular_velocity
 
 Moves robot by setting a forward velocity and an angular velocity.
 
@@ -170,7 +199,7 @@ turtlebot.set_linear_angular_velocity(v,w)
 
 <a name="set_linear_velocity_radius" />
 
-## set_linear_velocity_radius
+### set_linear_velocity_radius
 
 Moves robot by setting a forward velocity and a turning radius.
 
@@ -186,7 +215,7 @@ turtlebot.set_linear_velocity_radius(v, r)
 
 <a name="drive_straight" />
 
-## drive_straight
+### drive_straight
 
 Let the robot drive a fixed distance in a straight line at a certain speed.
 
@@ -203,7 +232,7 @@ turtlebot.drive_straight(distance, speed)
 
 <a name="drive_arc" />
 
-## drive_arc
+### drive_arc
 
 Let the robot drive a fixed arc segment at a certain speed.
 
@@ -220,7 +249,7 @@ turtlebot.drive_arc(speed, angle, r)
 
 <a name="stop" />
 
-## stop
+### stop
 
 Set all speeds of the robot to zero. 
 
