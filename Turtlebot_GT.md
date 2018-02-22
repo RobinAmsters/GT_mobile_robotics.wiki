@@ -65,16 +65,16 @@ will show documentation for the drive_straigth function.
 
 The Turlebot_GT class has a number of usefull properties:
 
--      ip: IP address of the robot. By default this should be 192.168.42.1
--      turtlebot: turtlebot object from the MATLAB ROS toolbox. You can use this to acces the functions from the Turtlebot Support Package, but you will rarely need thos.
--      vel_pub: publisher object for the /cmd_vel node
--      vel_msg:  Twist message that gets published by the velocity publisher
--      odom_prev: Previous position
--      sensor_sub: Subscriber to sensor state
--      timeout: Number of seconds to wait for ros messages
--      R: Wheel radius [m], default = 0.033
--      B: Wheelbase [m], default = 0.16
--      tick_to_rad: Conversion factor for ticks to radians [rad/tick], default = 0.001533981 
+- ip: IP address of the robot. By default this should be 192.168.42.1
+- turtlebot: turtlebot object from the MATLAB ROS toolbox. You can use this to acces the functions from the Turtlebot Support Package, but you will rarely need thos.
+- vel_pub: publisher object for the /cmd_vel node
+- vel_msg:  Twist message that gets published by the velocity publisher
+- odom_prev: Previous position
+- sensor_sub: Subscriber to sensor state
+- timeout: Number of seconds to wait for ros messages
+- R: Wheel radius [m], default = 0.033
+- B: Wheelbase [m], default = 0.16
+- tick_to_rad: Conversion factor for ticks to radians [rad/tick], default = 0.001533981 
 
 You can access any of these properties after making a Turtlebot_GT object. For example to access the wheel radius:
 
