@@ -110,9 +110,9 @@ Return battery voltage of the Turtlebot
 
 ### get_encoder_counts
 
-Returns left and right encoder counter values.   WARNING: occasionaly this value, which is an 12 bit integer, overflows. Causing very large discontinuities in wheel speed calculations
+Returns left and right encoder counter values with timestamp. This timestamp is expressed in [UNIX time](https://en.wikipedia.org/wiki/Unix_time).   WARNING: occasionally this value, which is an 12 bit integer, overflows. Causing very large discontinuities in wheel speed calculations
 
-**Usage**: [enc_left, enc_right] = turtlebot.get_encoder_counts()
+**Usage**: [enc_left, enc_right, time] = turtlebot.get_encoder_counts()
 
 **Inputs**:
 
@@ -122,6 +122,7 @@ Returns left and right encoder counter values.   WARNING: occasionaly this value
 
 - enc_left = left encoder counter value [tics]
 - enc_right = right encoder counter value [tics]
+- time = message timestamp converted to UNIX time [s]
 
 <a name="get_odometry" />
 
