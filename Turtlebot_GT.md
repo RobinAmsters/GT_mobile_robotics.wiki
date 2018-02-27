@@ -75,6 +75,8 @@ The Turlebot_GT class has a number of usefull properties:
 - R: Wheel radius [m], default = 0.033
 - B: Wheelbase [m], default = 0.16
 - tick_to_rad: Conversion factor for ticks to radians [rad/tick], default = 0.001533981 
+- w_max: maximum rotational speed [rad/s], default = 2.5. Requesting a higher speed will result in the output being saturated and a warning being raised.
+- v_max: maximum forward speed [m/s], default = 0.2. Requesting a higher speed will result in the output being saturated and a warning being raised.
 
 You can access any of these properties after making a Turtlebot_GT object. For example to access the wheel radius:
 
