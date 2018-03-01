@@ -24,6 +24,9 @@ Make sure that:
 - All required files are on your MATLAB search path path
 
 
+### Getter functions work, but not setter functions
+If you are able to receive data with the get_xxx functions (e.g. get_battery_voltage()) but you can't send data to the robot with the set_xxx functions (e.g. set_wheel_speeds), try turning of your firewall.
+
 
 ### Other problems
 
