@@ -59,7 +59,7 @@ A number of modifications have been made to the platform to make it more accessi
 ## Aliases 
 
 - eb='gedit ~/.bashrc'
-- nb='sudo nano ~/.bashrc'
+- nb='nano ~/.bashrc'
 - sb='source ~/.bashrc'
 - gs='git status'
 - gp='git pull'
