@@ -5,6 +5,7 @@ Current version: v0.22
 **09-11-2018** (v??):
 
 - Improved documentation of functions
+- ​
 
 **27-02-2018** (v0.22): 
 

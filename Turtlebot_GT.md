@@ -145,6 +145,7 @@ Return distance driven and angle turned since the last call to this function.
 
 
 <a name="get_linear_angular_velocity" />
+
 ### get_linear_angular_velocity
 
 Return measured linear and angular velocity (based on encoder tics)
