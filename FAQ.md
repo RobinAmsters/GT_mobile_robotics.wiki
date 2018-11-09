@@ -25,7 +25,7 @@ Make sure that:
 
 
 ### Getter functions work, but not setter functions
-If you are able to receive data with the get_xxx functions (e.g. get_battery_voltage()) but you can't send data to the robot with the set_xxx functions (e.g. set_wheel_speeds), try turning of your firewall.
+If you are able to receive data with the get_xxx functions (e.g. get_battery_voltage()) but you can't send data to the robot with the set_xxx functions (e.g. set_wheel_speeds), try turning of your firewall. If you have a full installation of ROS on your computer, then make sure the environment variables ROS_HOSTNAME and ROS_MASTER_URI are not set to localhost. It is recommended to set these to 192.168.42.4. Also make sure that in your ipv4 settings, the method is set to 'automatic (DHCP)'.
 
 
 ### Other problems
