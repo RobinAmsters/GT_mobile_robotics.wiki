@@ -6,6 +6,7 @@
 4. [Turtlebot_GT](#TB_GT)  
    - <a href="#get_battery_voltage">get_battery_voltage</a>
    - <a href="#get_encoder_counts">get_encoder_counts</a>
+   - <a href="#get_linear_angular_velocity">get_linear_angular_velocity</a>
    - <a href="#get_odometry">get_odometry</a>
    - <a href="#get_scan">get_scan</a>
    - <a href="#set_wheel_speeds">set_wheel_speeds</a>
@@ -13,6 +14,7 @@
    - <a href="#set_linear_velocity_radius">set_linear_velocity_radius</a>
    - <a href="#drive_straight">drive_straight</a>
    - <a href="#drive_straight">drive_arc</a>
+   - <a href="#turn_angle">turn_angle</a>
    - <a href="#stop">stop</a>
 
 
@@ -21,7 +23,7 @@
 
 # Introduction
 
-The MATLAB Robotics System Toolbox already lowers the barrier to entry for robotics programming considerably. It enables communication to ROS-based robots without the need for a full installation of ROS on your computer. This means that you don't need a separate partition, and don't have to learn Linux. However, it still requires knowledge of ROS and python or C++, which can take a while to master. Seeing as there are only three lab sessions in the mobile robotics course, an additional MATLAB toolbox was developed for this course called '*TB_tools*'. This toolbox sits on top of the Robotics System Toolbox, and provides an additional layer of abstraction. With this abstraction comes some restriction though, as functionality is much more limited. However, it contains everything you need for this course. Below you will find documentation for the files in the toolbox. It is good practice to end your program with:
+The MATLAB Robotics System Toolbox already lowers the barrier to entry for robotics programming considerably. It enables communication to ROS-based robots without the need for a full installation of ROS on your computer. This means that you don't need a separate partition, and don't have to learn Linux. However, it still requires knowledge of ROS, which can take a while to master. Therefore, an additional MATLAB toolbox was developed for this course called '*TB_tools*'. This toolbox sits on top of the Robotics System Toolbox, and provides an additional layer of abstraction. With this abstraction comes some restriction though, as functionality is much more limited. However, it contains everything you need for the courses at group T. Below you will find documentation for the files in the toolbox. It is good practice to end your program with:
 
 ```matlab
 rosshutdown
@@ -45,7 +47,7 @@ Sometimes your program will encounter an error while your robot is still driving
 
 # Turtlebot_GT
 
-The main functionality of the toolbox is contained inside this class definition. You can make a new Turtlebot object by:
+The main functionality of the toolbox is contained inside this class definition. You can make a new Turtlebot object with the following lines of code:
 ```matlab
 ip = '192.168.42.1';            % IP addres of the turlebot
 turtlebot = Turtlebot_GT(ip);
@@ -63,20 +65,20 @@ will show documentation for the drive_straigth function.
 
 ## Properties
 
-The Turlebot_GT class has a number of usefull properties:
+The Turlebot_GT class has a number of useful properties:
 
 - ip: IP address of the robot. By default this should be 192.168.42.1
-- turtlebot: turtlebot object from the MATLAB ROS toolbox. You can use this to acces the functions from the Turtlebot Support Package, but you will rarely need thos.
-- vel_pub: publisher object for the /cmd_vel node
+- turtlebot: turtlebot object from the MATLAB ROS toolbox. You can use this to access the functions from the Turtlebot Support Package, but you will rarely need those.
+- vel_pub: publisher object for the ''/cmd_vel' topic
 - vel_msg:  Twist message that gets published by the velocity publisher
 - odom_prev: Previous position
 - sensor_sub: Subscriber to sensor state
 - timeout: Number of seconds to wait for ros messages
-- R: Wheel radius [m], default = 0.033
-- B: Wheelbase [m], default = 0.16
-- tick_to_rad: Conversion factor for ticks to radians [rad/tick], default = 0.001533981 
-- w_max: maximum rotational speed [rad/s], default = 2.5. Requesting a higher speed will result in the output being saturated and a warning being raised.
-- v_max: maximum forward speed [m/s], default = 0.2. Requesting a higher speed will result in the output being saturated and a warning being raised.
+- R: Wheel radius [m], default = 0.033 m
+- B: Wheelbase [m], default = 0.16 m
+- tick_to_rad: Conversion factor for ticks to radians [rad/tick], default = 0.001533981 rad/tick
+- w_max: maximum rotational speed [rad/s], default = 2.5 rad/s. Requesting a higher speed will result in the output being saturated and a warning being raised. 
+- v_max: maximum forward speed [m/s], default = 0.2 m/s. Requesting a higher speed will result in the output being saturated and a warning being raised.
 
 You can access any of these properties after making a Turtlebot_GT object. For example to access the wheel radius:
 
@@ -132,15 +134,30 @@ Returns left and right encoder counter values with timestamp. This timestamp is 
 
 Return distance driven and angle turned since the last call to this function. 
 
-**Usage:**
-[ds,dth] = turtlebot.get_odometry()
+**Usage:** [ds,dth] = turtlebot.get_odometry()
 
 **Inputs**:
    - None
 
 **Outputs:**
-   - ds = Distance driven since the last function call in meters. This is defined as: ds = sqrt(dx^2 + dy^2). With dx and dy the distance traveled along the x- and y-axes, respectively.
+   - ds = Distance driven since the last function call in meters. This is defined as: $ds = \sqrt{dx^2 + dy^2}$. With $dx$ and $dy$ the distance traveled along the x- and y-axes, respectively.
    - dth = Angle turned around the vertical axis since the last function call in radians.
+
+
+<a name="get_linear_angular_velocity" />
+### get_linear_angular_velocity
+
+Return measured linear and angular velocity (based on encoder tics)
+
+**Usage:** [v, w] = turtlebot.get_linear_angular_velocity()
+
+**Inputs**:
+   - None
+
+**Outputs**:
+
+   - v = forward velocity along direction of turtlebot [m/s]
+   - w = angular velocity around vertical [rad/s]
 
 <a name="get_scan" />
 
@@ -148,8 +165,7 @@ Return distance driven and angle turned since the last call to this function.
 
 Get data from laser scanner.
 
-**Usage:**
-[scan] = turtlebot.get_scan()
+**Usage:** [scan] = turtlebot.get_scan()
 
 **Inputs**:
 - None
@@ -171,8 +187,7 @@ scatter(x,y);                               % Plot coordinates
 
 Set the rotational speed of the left and right wheel
 
-**Usage:**
-turtlebot.set_wheel_speeds(W_R, W_L)
+**Usage:** turtlebot.set_wheel_speeds(W_R, W_L)
 
 **Inputs:**
 
@@ -190,8 +205,7 @@ turtlebot.set_wheel_speeds(W_R, W_L)
 
 Moves robot by setting a forward velocity and an angular velocity.
 
-**Usage:**
-turtlebot.set_linear_angular_velocity(v,w)
+**Usage:** turtlebot.set_linear_angular_velocity(v,w)
 
 **Inputs:**
 - v = linear velocity along the X-axis of the robot in meters per second. A positive velocity makes the robot drive forwards. A negative velocity makes the robot drive backwards. Maximum speed is 0.2 m/s.
@@ -206,8 +220,7 @@ turtlebot.set_linear_angular_velocity(v,w)
 
 Moves robot by setting a forward velocity and a turning radius.
 
-**Usage:**
-turtlebot.set_linear_velocity_radius(v, r)
+**Usage:** turtlebot.set_linear_velocity_radius(v, r)
 
 **Inputs:**
 - v = linear velocity along the X-axis of the robot in meters per second. A positive velocity makes the robot drive forwards. A negative velocity makes the robot drive backwards. Maximum speed is 0.2 m/s.
@@ -222,8 +235,7 @@ turtlebot.set_linear_velocity_radius(v, r)
 
 Let the robot drive a fixed distance in a straight line at a certain speed.
 
-**Usage:**
-turtlebot.drive_straight(distance, speed)
+**Usage:** turtlebot.drive_straight(distance, speed)
 
 **Inputs:**
 - distance = distance to travel in meters.
@@ -239,8 +251,7 @@ turtlebot.drive_straight(distance, speed)
 
 Let the robot drive a fixed arc segment at a certain speed.
 
-**Usage:**
-turtlebot.drive_arc(speed, angle, r)
+**Usage:** turtlebot.drive_arc(speed, angle, r)
 
 **Inputs:**
 - speed = speed at which to drive in meters per second. A positive velocity makes the robot drive forwards. A negative velocity makes the robot drive backwards. Maximum speed is 0.2 m/s.
@@ -250,14 +261,30 @@ turtlebot.drive_arc(speed, angle, r)
 **Outputs:**
 - None
 
+<a name="turn_angle" />
+
+### turn_angle
+
+Let the robot turn a fixed angle at a certain angular speed
+
+**Usage**: turn_angle(turtle, angle, angular_speed)
+
+**Inputs**:
+
+- angle = angle to turn in radians
+- angular_speed = speed at which to turn in radians per second. A positive velocity makes the robot turn counterclockwise. A negative velocity makes the robot turn clockwise.
+
+**Outputs:**
+
+- None
+
 <a name="stop" />
 
 ### stop
 
 Set all speeds of the robot to zero. 
 
-**Usage:**
-turtlebot.stop()
+**Usage:** turtlebot.stop()
 
 **Inputs:**
 - None

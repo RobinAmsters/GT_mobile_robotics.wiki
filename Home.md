@@ -1,6 +1,6 @@
 Welcome to the group T mobile robotics wiki! This wiki contains documentation about the software and hardware that is used for mobile robotics education at KU Leuven campus group T. 
 
-If you are new to the courses, or you are starting you thesis, please visit the [getting started page](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Getting-started)). 
+If you are new to the courses, or you are starting your master thesis, please visit the [getting started page](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/Getting-started)). 
 
 Course specific information can be found in the links below:
 - [Mobile robotics](https://github.com/RobinAmsters/GT_mobile_robotics/wiki/MR)

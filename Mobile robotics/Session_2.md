@@ -19,7 +19,7 @@ In order to be productive during this exercise session, you will have to:
 
 ## Exercise 1
 We want to design a Kalman filter that tracks the position/velocity of a truck on infinitely long straight rails. Initially the truck is stationary at position , then it starts moving with an unknown acceleration. 
-We measure the velocity of the truck every  = 0,1 seconds, but these measurements are imprecise; we want to obtain an estimate of where the truck is and what its velocity is. 
+We measure the position of the truck every  = 0,1 seconds, but these measurements are imprecise; we want to obtain an estimate of where the truck is and what its velocity is. 
 We assume that between every time-step the truck undergoes a constant acceleration of  a = 0,1 [m/s²] . The process model uncertainty is normally distributed, with mean [0,0]  and standard deviations of 0,2 [m] and 0,1[m/s]  
 At each time step, a noisy measurement of the true position of the truck is made. Let us suppose the measurement noise is also normally distributed, with mean 0 and standard deviation 0,05 [m/s].
 
