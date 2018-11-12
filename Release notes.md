@@ -2,10 +2,10 @@
 
 Current version: v0.22
 
-**09-11-2018** (v??):
+**12-11-2018** (v0.3):
 
 - Improved documentation of functions
-- ​
+- Added script to export documentation to pdf
 
 **27-02-2018** (v0.22): 
 
