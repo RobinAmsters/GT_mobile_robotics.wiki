@@ -8,3 +8,12 @@ A complete guide on Turtlebot simulation is available on the [official documenta
 
 Following installation of linux, ROS and the turtlebot packages, you can create your own world models in the Gazebo simulator. You can go through the [tutorials](http://gazebosim.org/tutorials) to learn more about the simulator itself. Alternatively, you can use the examples provided on this repository (in the 'embedded_ control_ sytems' -> 'turtlebot3_simulation' folder). First move the world files to the 'turtlebot3 _gazebo/worlds' folder. Usually, this is folder is located in: '~/catkin _ws/src/turtlebot3 _simulations/turtlebot3 _gazebo/worlds/'.
 
+The launch files in the 'embedded_ control_ sytems' folder can provide a starting point for your simulations. If you want to use a different world file, simply change the 'world_name' argument. Starting coordinates can be set with the 'x _pos, y _pos and z _pos' arguments. The launch file will start a gazebo world simulation with a turtlebot inside. You should now be able to perform send commands (e.g. via teleoperation) and receive simulated sensor data. 
+
+You can use the Gazebo simulator in combination with the MATLAB toolbox:
+1. Start the Gazebo simulation
+2. Change the Turtlebot ip address to 'localhost'
+3. Comment the turtle.sensor_sub line in the Turtlebot _GT class definition (should be around line 66). Don't forget to change this back when using the physical robot !
+4. The bringup files should now either move the robot, or show simulated LIDAR measurements. The following functions will also be unavaible:
+ - get_ battery_voltage
+ - get_ encoder_counts
