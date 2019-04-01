@@ -150,7 +150,7 @@ Return distance driven and angle turned since the last call to this function.
 
 Return measured linear and angular velocity (based on encoder tics)
 
-**Usage:** [v, w] = turtlebot.get_linear_angular_velocity()
+**Usage:** [v, w, time] = turtlebot.get_linear_angular_velocity()
 
 **Inputs**:
    - None
@@ -159,6 +159,7 @@ Return measured linear and angular velocity (based on encoder tics)
 
    - v = forward velocity along direction of turtlebot [m/s]
    - w = angular velocity around vertical [rad/s]
+   - time = message timestamp converted to UNIX time [s]
 
 <a name="get_scan" />
 
