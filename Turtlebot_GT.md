@@ -7,6 +7,7 @@
    - <a href="#get_battery_voltage">get_battery_voltage</a>
    - <a href="#get_encoder_counts">get_encoder_counts</a>
    - <a href="#get_linear_angular_velocity">get_linear_angular_velocity</a>
+   - <a href="#get_imu">get_imu</a>
    - <a href="#get_odometry">get_odometry</a>
    - <a href="#get_scan">get_scan</a>
    - <a href="#set_wheel_speeds">set_wheel_speeds</a>
@@ -128,6 +129,20 @@ Returns left and right encoder counter values with timestamp. This timestamp is 
 - enc_right = right encoder counter value [tics]
 - time = message timestamp converted to UNIX time [s]
 
+<a name="get_imu" />
+
+### get_imu
+Returns the angle as measured by the gyroscope
+
+**Usage**: [theta] = turtlebot.get_imu(turtle)
+
+**Inputs**:
+
+- None
+
+**Outputs**:
+- theta = heading angle [rad]
+
 <a name="get_odometry" />
 
 ### get_odometry
@@ -159,7 +174,7 @@ Return measured linear and angular velocity (based on encoder tics)
 
    - v = forward velocity along direction of turtlebot [m/s]
    - w = angular velocity around vertical [rad/s]
-   - time = message timestamp converted to UNIX time [s]
+      	- time = message timestamp converted to UNIX time [s]
 
 <a name="get_scan" />
 
@@ -181,7 +196,6 @@ scan = turtlebot.get_scan();                % Get LIDAR scan data
 [x,y]=pol2cart(scan.Angles,scan.Ranges);    % Convert to Carthesian coordinates
 scatter(x,y);                               % Plot coordinates
 ```
-
 
 <a name="set_wheel_speeds" />
 
