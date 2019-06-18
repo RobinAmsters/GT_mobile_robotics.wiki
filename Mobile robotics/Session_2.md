@@ -27,16 +27,16 @@ At each time step, a noisy measurement of the true position of the truck is made
 2. Determine all the relevant matrices for the Kalman filter design: F, H, Q, R, x\_0, P\_0
 
 ## Exercise 2
-Simulate the Kalman filter behavior using the template file “[ExerciseSession2_1.m](https://github.com/RobinAmsters/GT_mobile_robotics/blob/master/Mobile%20robotics%20-%20exercise%20sessions/Session%202/ExerciseSession2_1.m)” The input signal and the measurements are specified in the template. Try changing the measurement noise and make a comparison to dead reckoning.
+Simulate the Kalman filter behavior using the template file “[ExerciseSession2_1.m](https://github.com/RobinAmsters/GT_mobile_robotics/blob/master/mobile_robotics/Session%202/ExerciseSession2_1.m)” The input signal and the measurements are specified in the template. Try changing the measurement noise and make a comparison to dead reckoning.
 
 ## Exercise 3
-Edit the file “[ExerciseSession2_2.m](https://github.com/RobinAmsters/GT_mobile_robotics/blob/master/Mobile%20robotics%20-%20exercise%20sessions/Session%202/ExerciseSession2_2.m)” to simulate a deadreckoning mobile robot with initial uncertainty on the positions of 1cm standard deviation and on the heading angle of 0,1 radians standard deviation.
+Edit the file “[ExerciseSession2_2.m](https://github.com/RobinAmsters/GT_mobile_robotics/blob/master/mobile_robotics/Session%202/ExerciseSession2_2.m)” to simulate a deadreckoning mobile robot with initial uncertainty on the positions of 1cm standard deviation and on the heading angle of 0,1 radians standard deviation.
 
 1. Takes as initial state estimate on the position x=0,1 [m], y=0,5 [m] and the heading angle theta = 0,1 [rad].
 2. Save the figure.
 
 ## Exercise 4
-Edit the file “[ExerciseSession2_2.m](https://github.com/RobinAmsters/GT_mobile_robotics/blob/master/Mobile%20robotics%20-%20exercise%20sessions/Session%202/ExerciseSession2_2.m)” to simulate a prediction-correction Kalman filter for a mobile robot with:
+Edit the file “[ExerciseSession2_2.m](https://github.com/RobinAmsters/GT_mobile_robotics/blob/master/mobile_robotics/Session%202/ExerciseSession2_2.m)” to simulate a prediction-correction Kalman filter for a mobile robot with:
 
 1. The initial state estimate of the previous exercise
 2. The uncertainty on the distance and bearing angle are 0,1 [cm] and 0,1 [rad].
