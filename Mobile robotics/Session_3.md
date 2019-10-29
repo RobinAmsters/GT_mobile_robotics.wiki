@@ -20,7 +20,7 @@ In order to be productive during this exercise session, you will have to:
   - Try to find different scenarios were the “roughness” of this terrain plays a role.
   - Which of these path planning methods will result in the longest/shortest path?
 
-![](https://imgur.com/7JcQAkt.jpg) 
+![](../../wiki/images/session_3_prep.png) 
 
 1. Write a simple case switcher which as result will display every second the numbers 1 to 3. The display command for each number should of course be in the 3 different cases.
 2. Draw the simple Finite State Machine of a vending machine. The machine should at least expect coins before giving a soda! 
@@ -37,8 +37,8 @@ startup_PathPlanning is located in rvctools (Corke simulation library). Run it t
 3. Use the Voronoi Diagram algorithm. What is the strategy behind this path planning?
 #### D*
 4. Finally, try out the D* algorithm. This algorithm is a bit more complex, because you can put different cost of crossing a unit square in this planner. If you take the default values of a terrain crossing cost, this planner will give you exactly the same path as the distance transform. But this algorithm becomes more interesting when you can recalculate a planning, given a change in the terrain cost.
-  a. Try making a large change in the map. Make a rectangle on the current path a high cost value, or a rectangle outside the path a small so that it can potentially change the optimal path. Note that you will have to charge the path planner again if you want to undue a change in terrain cost, all changes are added and saved until you quite a specific path planner. What can you conclude on the path planning time?
-  b. Try making a small modification (negligible impact on the current optimal path, extreme example, set cost to default!). What can you conclude on the path planning time?
+    a. Try making a large change in the map. Make a rectangle on the current path a high cost value, or a rectangle outside the path a small so that it can potentially change the optimal path. Note that you will have to charge the path planner again if you want to undue a change in terrain cost, all changes are added and saved until you quite a specific path planner. What can you conclude on the path planning time?
+    b. Try making a small modification (negligible impact on the current optimal path, extreme example, set cost to default!). What can you conclude on the path planning time?
 
 ## Exercise 2
 Now that you have analyzed the individual path planner and understand their basic strategy, let’s take a step further and compare them in a real life situation!
