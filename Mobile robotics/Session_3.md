@@ -20,7 +20,7 @@ In order to be productive during this exercise session, you will have to:
   - Try to find different scenarios were the “roughness” of this terrain plays a role.
   - Which of these path planning methods will result in the longest/shortest path?
 
-![](../../wiki/images/session_3_prep.png) 
+![](https://i.imgur.com/1iOnvHU.png) 
 
 1. Write a simple case switcher which as result will display every second the numbers 1 to 3. The display command for each number should of course be in the 3 different cases.
 2. Draw the simple Finite State Machine of a vending machine. The machine should at least expect coins before giving a soda! 
