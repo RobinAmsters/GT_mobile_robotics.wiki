@@ -1,6 +1,21 @@
 ## Release notes
 
-Current version: v0.22
+Current version: v1.2
+
+**02-04-2020** (v1.2):
+
+- Add simulator examples
+
+**31-10-2019** (v1.1):
+
+- Add/fix exercises mobile robotics
+
+**10-5-2019** (v1.0):
+
+- Add Gazebo simulation files
+- uupdate wiki
+- return time with velocities
+- add get_imu
 
 **12-11-2018** (v0.3):
 
